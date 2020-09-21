@@ -1,0 +1,659 @@
+# IPTC Sport development
+https://iptc.org/standards/sportsml-g2/
+
+## Goal
+It is our hope that non-IPTC members, such as major sports leagues and special-event producers, will rally behind SportsML as a global standard. Our shared goal is to make the deployment of interactive sports data applications as easy as possible for customers of sports data feeds.
+
+## What's in SportsML?
+
+SportsML supports the identification and description of a tremendous number of sports characteristics. Highlights include:
+
+[cols="2,2a"]
+|===
+
+| Scores: Who's winning, and how did the score change?
+| http://cv.iptc.org/newscodes/spfixt/event-score +
+ http://cv.iptc.org/newscodes/spfixt/scoreboard +
+http://cv.iptc.org/newscodes/spfixt/tournament-scoreboard +
+http://cv.iptc.org/newscodes/spfixt/winners
+
+| Schedules: Who's playing who, when, and where?
+| http://cv.iptc.org/newscodes/spfixt/schedule +
+http://cv.iptc.org/newscodes/spfixt/schedule-daily +
+http://cv.iptc.org/newscodes/spfixt/schedule-monthly +
+http://cv.iptc.org/newscodes/spfixt/schedule-playoff +
+http://cv.iptc.org/newscodes/spfixt/schedule-single-team +
+http://cv.iptc.org/newscodes/spfixt/schedule-tournament +
+http://cv.iptc.org/newscodes/spfixt/tournament-schedule +
+(I am assuming that this would cover a season. PK: I’m not sure how this got in there, needs review.)
+
+| Standings: Who's in first place? Who's closest to qualifying for the championship?
+| http://cv.iptc.org/newscodes/spfixt/standings +
+ http://cv.iptc.org/newscodes/spfixt/standings-by-division
+
+| Statistics: How do the players and/or teams measure up against one another in various categories?
+| http://cv.iptc.org/newscodes/spfixt/individual-bests +
+http://cv.iptc.org/newscodes/spfixt/individual-stats +
+http://cv.iptc.org/newscodes/spfixt/leader-list +
+http://cv.iptc.org/newscodes/spfixt/event-highs-player +
+http://cv.iptc.org/newscodes/spfixt/event-score +
+There are a few more to review
+
+| News: How do we combine editorial coverage of sports with all these data feeds? +
+How do we package metadata- and multimedia-filled articles together with sports data?
+| http://cv.iptc.org/newscodes/spfixt/general-news +
+May need a way of using match IDs or Comp IDs to be surfaced within a general news article +
+Note: Fixtures / Match IDs can change if there is a postponement, rearrangement etc +
+Eg If a TV station (sky) wants a match on a Monday night rather than the Saturday. Pandemic has added a lot of issues here. +
+Teams, Comps and players stay consistent. +
+Most news organisations are looking towards a level of automation with aspects of their sport coverage. +
+This will allow the organisations to save costs but still provide a level of detail that will engage the audience.
+
+|===
+
+http://cv.iptc.org/newscodes/spfixt/
+
+https://iptc.org/standards/newsml-g2/iptc-catalog/
+
+## The Newsroom
+
+We can break down a newsroom into 3 main areas:
+
+### Content
+
+Either created or commissioned by the newsroom or coming via wire services.
+
+Rather than just thinking about the website or app, we should take into consideration internal systems and processes as well. 
+
+* How do they get wire copy into the business? From multiple suppliers. 
+* Does the wire system ‘talk’ to the CMS? 
+* How does this fit with the ad system? 
+
+### Concepts
+
+Content tagged with consistent concepts across the sport domain in order to provide audience facing products, syndication and search.
+
+Sport is a well defined domain model at the top level with more variation at athlete / player level, although it is still manageable season to season.
+
+### Statistics
+
+Sport comes with an array of statistics that are relevant to each sport and are used by organisations to provide insight, assistance with storytelling and a basic service for the audience to find out fixtures and results. 
+
+Most organisations buy a lot of detailed statistics from a provider (such as Opta or Gracenote) although not everything is used due to a number of factors including lack of technical resources to implement, misalignment with overall strategy 
+
+Most sport data providers also provide a series of .js widgets that the news organisation then embeds into pages. This can sometimes be preferable to using the actual feeds. Both feeds and widgets are usually covered in the contract.
+
+This means that there are overheads on testing and integration and management (after promotion and relegation). Also testing, CSS issues etc 
+
+“What can the IPTC do to help make these processes easier for News organisations?”
+
+Something about ease of switching providers? Imagine you need to factor in cost of change to api contracts in total cost currently. Maybe a small fraction. But a mix of providers is currently pretty painful as is.
+
+Few newsrooms use the id’s intelligently for it to be painful for them. Basically they can change out providers and the key id’s with little pain. Although there is a large manual overhead of managing widgets etc 
+
+_Jim: Olympics v day to day sport is a good example here. Rights are carved up differently and your usual suppliers may not have access to the data so you have to go with a whole new provider - who will have different IDs and systems._
+
+But that reflects more on how little the value of the data is being exploited?
+
+## Scope
+
+Rather than trying to solve all the problems, IPTC should focus on a competition within a sport that will help prove out benefits and flag up any wider issues. 
+
+In order to fit in with previously scheduled IPTC events in Autumn 2020 and Spring 2021, we suggest that the focus is on:
+
+**European Football championships for April 2021**
+https://en.wikipedia.org/wiki/UEFA_Euro_2020
+* We already know teams, venues, schedule for the Euros
+* Coaches could change but risk is low this close to the tournament
+* Players for the tournament will be announced less than a month before the start of the tournament. There are some rules for when they are announced and when they can change.
+
+**Premier League 2020-21 Season**
+We already know most of the relevant info for the new 2020-2021 season. Starts Sept 12th.
+
+**NFL (suggestion): **
+I think that rosters are defined and also fixtures, teams, coaches etc I’ll have a look in more detail.
+https://en.wikipedia.org/wiki/2020_NFL_season
+
+**MLS 2020-21 (ongoing): **
+Slightly different format to Premier League with conferences and ‘play offs’ at the end of the season 
+
+https://en.wikipedia.org/wiki/2020_Major_League_Soccer_season
+
+I would suggest we start with wikipedia IDs and I am happy to chat to PA / Opta / Gracenote etc to see if they are interested in being involved or allowing us to use CV / IDs. Glad that Datalanguage are happy to help as well. 
+
+### Fixtures
+It does need emphasising that the fixture list is key to everything in a sport organisation.
+
+* It is usually defined by a completely separate body
+* It changes frequently due to TV schedules and clashes with other competitions
+
+For a newsroom:
+* It impacts staff rotas - ediatial, operational etc 
+* Planned income and revenue streams - advertising etc 
+* Development and technical roadmaps - peak traffic times for sport vs breaking news events
+* Operational support (matches do not happened between 9-5 usually)
+
+### Structure
+If you take a Saturday 3pm Kick off in the Premier League, teams have to make announcements at specific times.
+
+Friday morning / afternoon - press conference and wider squad announcement on the wires
+Saturday - 30-60 mins before kick off, the team sheet (11 starters + subs) has to be announced.
+
+There are variations depending on competition and country. 
+
+### Stretch goals
+
+How do we use a consistent structure across sports, to allow for more seamless joins across images, video and text?
+
+Images are tagged with the same vocabulary you would use for the text coverage, and the image could be of a specific incident during a match. Eg fixture / Teams / player / competition / goal.
+
+Video can be edited to show a highlight reel of goals, cards etc and would also use the same vocabulary we have defined. 
+
+Edit points are manually added to video streams for easier review post-match but could they be added from data feeds?
+
+## Content
+Either created or commissioned by the newsroom or coming via wire services.
+
+Sport newsrooms are very structured in the content they create (examples) 
+
+
+General News story 
+
+http://cv.iptc.org/newscodes/spfixt/general-news
+Match preview
+
+http://cv.iptc.org/newscodes/spfixt/pre-event-coverage
+Live coverage 
+
+http://cv.iptc.org/newscodes/genre/Fixture (suggestion)
+
+
+Match report 
+
+http://cv.iptc.org/newscodes/spfixt/post-event-coverage (suggestion)
+
+
+Match analysis 
+
+http://cv.iptc.org/newscodes/genre/Analysis
+
+
+Opinion piece (chief writer or celeb)
+
+http://cv.iptc.org/newscodes/genre/Opinion
+
+
+Interview 
+
+
+
+Q&A
+
+http://cv.iptc.org/newscodes/genre/Question_and_Answer_Session
+
+
+Photo Gallery 
+
+
+
+Profile
+
+http://cv.iptc.org/newscodes/genre/Profile
+
+
+Feature
+
+http://cv.iptc.org/newscodes/genre/Feature
+
+
+
+It doesn't have to be written content. This can apply to video content as well. 
+
+Do we have schemas that could be leveraged by both suppliers (such as PA) and publishers (such as the BBC)?
+
+Better understanding of content types helps a business with reporting, syndication and Product development.
+
+Could we use this list initially and send out a simple questionnaire to IPTC members to get some feedback on content types?
+
+Example (not fully fleshed out)
+A match Preview
+http://cv.iptc.org/newscodes/spfixt/pre-event-coverage
+Of a game between Liverpool FC and Chelsea FC in the Premier League 2020-2021
+Tagged
+Liverpool, FC, Chelsea FC, Premier League
+Relevant data
+http://cv.iptc.org/newscodes/spfixt/lineup (when available)
+
+http://cv.iptc.org/newscodes/spfixt/schedule-tournament
+
+http://cv.iptc.org/newscodes/spfixt/standings-by-division
+
+http://cv.iptc.org/newscodes/spfixt/individual-stats
+
+Head to head for past 6 fixtures
+http://cv.iptc.org/newscodes/spfixt/team-comparison
+
+
+Leading goalscorers from each team
+
+Leading assists in each team
+
+Clean sheets from goalkeepers
+Kick off time
+??
+Location 
+http://cv.iptc.org/newscodes/location/Sublocation
+
+
+Date of match
+???
+
+
+
+Concepts
+“Sport controlled vocabulary” 
+
+Once we have agreed an area and scope then this can be pulled together. From experience, unless this is locked down, it can cause issues within a newsroom and different systems with different teams using a different CV. 
+
+It is a data management challenge.
+
+Competitions - Consistent. Sponsors and names can change but infrequently.
+Teams - full name, short name, 3 letter code, language variations. Very consistent.
+Players / Athletes - sometimes shirt name and real name are very different. Eg Pele is Edson Arantes do Nascimento
+Locations / stadiums 
+Officials 
+Manager / coach - change more frequently than other concepts. 
+
+Statistics
+Incredibly detailed and can be used across Print, web and TV / video within an organisation. 
+
+Start simple for our deadline, to get data into a shape that would work:
+
+Fixtures - per team, per competition
+Results - per team, per competition
+Competition table - full table 
+Group tables - needed for Euros
+
+
+Schema.org
+Not adverse to making changes 
+
+There is an ambition to get data into schema.org
+
+https://schema.org/SportsEvent
+
+https://schema.org/SportsTeam
+
+https://schema.org/Person
+
+https://schema.org/sport
+
+Business example (can be edited) 
+
+Cutting back the level of County Cricket coverage was a conscious choice regarding driving staffing efficiencies in the Newsroom.
+
+The Newsroom is now getting criticism from the audience for their lack of County Cricket coverage. 
+
+A project on automatic creation of match reports (not live pages) that would allow the newsroom to differentiate itself in the Sport market. 
+
+The more content that we have on teams - not just competitions - would also make a degree of personalisation worthwhile in an app.
+
+User Research example:
+
+“Here, I know how to get to the team I'm interested in. I get all the stories, then on the left the results etc. all on a handy page. Then I get the player info, the stats, all sports people love stats I love stats.”
+
+
+What could be the process?
+
+1. The business buys County Cricket match reports off PA - they come in on the wires.
+
+2. The business also buys County cricket scorecards from Opta - which is currently a manual process of adding to relevant pages.
+
+3. Sport editorial teams do not always have the staff resource or time to cut and paste reports from the wires and add into the CMS.
+
+
+Would would make the process easier for organisations?
+
+1. Ingest the Match Reports into a CMS - automatically creating a new page for every match report.
+
+2. Ensure that there is a consistent schema of the reports from PA that will enable this to be an efficient process.
+
+3. Link the Scorecards via match IDs to the article so we have 'one page per report' where the scorecards appear below the report creating a 'one stop shop' for audiences. We can get all of these IDs from Opta.
+
+4. Once the copy is in the CMS, Editorial can then edit the match reports to ensure headlines, copy and maybe a picture, are fit for purpose and then publish.
+
+5. I would expect the page to be tagged automatically with the correct concepts. We will know it is a County Championship report between Yorkshire CCC and Surrey CCC at the Kia Oval.
+
+6. Later, I would expect pictures from various agencies that are also about the same event, to be suggested to the journalists, so they can add to the article if necessary. Sport has a defined set of concepts so it should be possible to map different suppliers to the same concept.
+
+This can be expanded to other assets as well - video, data, photos, text etc
+
+Copy and assets do not necessarily come from the same suppliers but in fact are all talking about the same concept.
+
+ How does the IPTC help News organisations solve these problems?
+
+
+
+
+
+
+Mapping IDs
+One of the key aspects of a project like this, is the ability to map IDs of the same concept from different suppliers against the IDs that are used internally within the organisation for content.
+
+This can also be expanded to make internal processes more consistent and easier, such as advertising, sponsorship, reporting and analytics.
+
+
+Actions
+I was thinking that we could speak to some of the suppliers that are signed to IPTC anyway (PA, Thomson Reuters) and maybe one of the Newsrooms to start to demonstrate how to join together the supplier / ingest / audience-facing product flow. 
+
+I would suggest we start with wikipedia IDs and I am happy to chat to PA / Opta / Gracenote etc to see if they are interested in being involved or allowing us to use CV / IDs. 
+
+Datalanguage are willing to offer their new application platform to try this out. The first thing we might do is import some of those CVs I showed you and then add in entities like teams, players, coaches, venues, etc.
+
+Slack channel?
+
+Could we use this content list initially and send out a simple questionnaire to IPTC members to get some feedback on content types?
+
+https://miro.com/welcome/IOF5d4gvKdpt418NAZT9S5GU2yOkp57UqvSLOAq8EinXwJ6RyNpnbUaPDmYtPZrU
+
+http://wiki.goodrelations-vocabulary.org/Vocabularies 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sport Model
+
+
+
+
+
+
+
+Domain dictionary (based on SportsML)
+Event - a meeting of players/teams aka a match
+Action - something that happens within an event, eg a pass or a goal
+Performance (implied in SportsML) - an instance of a player in a team at an event
+Team - need to distinguish between overall squad, lineup for a given event, actual team at the game
+
+
+Use Cases - rough draft
+To manage scope, this is all specific to one competition (Premier League).
+
+This is just basic facts rather than looking at more analysis and percentages.
+
+
+Teams
+1
+Who are the players in a given team?
+Actual starting XI players for a specific match plus substitutes (subs amounts can vary depending on competition)
+Match squad
+Overall season Premier League Squad for a team (Note: this can be changed for different competitions)
+
+
+2
+Who won a particular match?
+3
+What was the result of a particular match?
+4
+How many games has the team played this season so far?
+5
+How many games has the team won?
+6
+How many games has the team lost?
+7
+How many games has the team drawn?
+8
+How many goals has the team scored?
+And who scored them?
+
+Note: sometimes the data companies make mistakes on who scored and corrections are sent out
+
+Also, there is a dubious goals panel who will make corrections post match
+
+
+9
+How many goals has the team conceded?
+10
+How many clean sheets has the team kept?
+11
+How many penalties has the team conceded?
+12
+How many yellow cards has the team received?
+13
+How many red cards has the team received?
+And who got the cards?
+
+14
+What is the players position?
+Eg Defender, GK etc 
+15
+
+
+
+
+
+
+Competition 
+1
+What are the teams in a competition or league? (treat competition and league as the same for now, maybe they become different later)
+
+Football 
+Premier League - League competition 
+FA Cup - Knockout comp
+Champions League - Mini league followed by knockout 
+World Cup - Mini league followed by knockout 
+Bundesliga - League competition 
+Serie A  - League competition 
+MLS - Mini leagues followed by knockout 
+Championship - League followed by knockout (playoffs)
+
+NFL - Mini leagues followed by knockout 
+NBA - Mini leagues followed by knockout 
+NHL - Mini leagues followed by knockout 
+
+Premiership Rugby - League followed by knockout (playoffs)
+7s rugby - Mini leagues followed by knockout 
+NRL - League followed by knockout (playoffs)
+6 Nations - League competition 
+
+Olympic Hockey - Mini leagues followed by knockout 
+
+Tennis ATP and WTA - Knockout comp
+
+F1 - League comp
+
+I am sure there are a few more to apply this to.
+
+
+
+2
+Table - What is the current standings of a given competition/league?
+3
+Fixtures - What is the schedule of a given competition/league - upcoming matches? 
+4
+Results - What are the results of all previous matches played in this competition this season?
+5
+Match Result
+Which team won?
+Was it a draw?
+What team lost?
+
+6
+What was the result the last time these two teams met? In this competition 
+7
+Total amount of goals in the comp
+Who scored them?
+How many
+
+Eg 
+
+S. Oliver (Lewes Town)……………...12
+P. Kelly (Toronto FC)......……….…..11
+B. Quinn (Melbourne FC)..…….........9
+
+
+8
+Total amount of yellow cards
+9
+Total amount of red cards
+10
+
+
+11
+
+
+
+Note - fixtures can change times and dates due to TV schedules, weather and pandemics.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Individual Player
+1
+Was the player in the starting line up?
+Were they a sub?
+
+2
+How many minutes did they play in a specific match?
+How many minutes have they played across the whole season? In The premier league
+
+
+3
+Did they score a goal?
+How was that goal scored? 
+Shot
+left foot
+right foot
+Header
+Penalty
+freekick
+
+
+4
+Did the player ‘assist’ a goal?
+5
+Was the player substituted? - Y/N and time they went off
+6
+Yellow card - what for?
+7
+Red card
+Straight Red card - what for?
+2 x yellow = red - what for?
+
+8
+How many matches did they play in? This season
+9
+How many matches did they start? This season
+10
+How many matches were they subs in? This season
+11
+What is the squad (shirt) number? This season
+12
+What is the players position?
+Eg Defender, GK etc 
+13
+Stretch
+I could do something about touches, passes etc 
+
+
+
+
+Individual Match
+1
+What was the result the last time these two teams met? Across all competitions this season 
+2
+Where is it being played?
+3
+What time is the kick off?
+4
+Who is the referee?
+5
+What's the starting line ups for each team?
+Who were the subs?
+
+6
+What was the attendance? 
+7
+Match Result
+Which team won?
+Was it a draw?
+What team lost?
+
+8
+Who scored?
+What time?
+
+9
+How many yellow cards?
+Who got the card?
+Which team are they in?
+Why?
+What time was it awarded?
+
+10
+How many red cards?
+Who got the card?
+Which team are they in?
+Why?
+What time was it awarded?
+
+11
+
+
+
+
+
+
+
+
+
+
+
+
+
+

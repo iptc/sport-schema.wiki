@@ -65,7 +65,7 @@ B. Quinn (Melbourne FC)....9
 1. Total amount of red cards
 1. Handling changes to fixtures and lineups: fixtures can change times and dates due to TV schedules, weather and pandemics.
 
-Individual Player-level use cases
+## Individual Player-level use cases
 1. Was this player in the starting line up?
 1. Was this player a sub in the starting line up?
 1. How many minutes did this player play in a specific match?
@@ -83,47 +83,15 @@ Individual Player-level use cases
 1. What is the players position? (Eg Defender, GK etc)
 1. Stretch: we could do something about touches, passes etc 
 
-Individual Match
-1
-What was the result the last time these two teams met? Across all competitions this season 
-2
-Where is it being played?
-3
-What time is the kick off?
-4
-Who is the referee?
-5
-What's the starting line ups for each team?
-Who were the subs?
-
-6
-What was the attendance? 
-7
-Match Result
-Which team won?
-Was it a draw?
-What team lost?
-
-8
-Who scored?
-What time?
-
-9
-How many yellow cards?
-Who got the card?
-Which team are they in?
-Why?
-What time was it awarded?
-
-10
-How many red cards?
-Who got the card?
-Which team are they in?
-Why?
-What time was it awarded?
-
-11
-
-
-
-
+## Individual Match-level use cases
+1. What was the result the last time these two teams met? Across all competitions this season 
+1. Where is this match being played?
+1. What time is the kick off for this match?
+1. Who is the referee for this match?
+1. What's the starting line ups for each team in this match?
+1. Who were the subs for each team in this match?
+1. What was the attendance for this match?
+1. What was the result for this match? Which team won? Was it a draw? What team lost?
+1. Who scored? At what time?
+1. How many yellow cards? Who got the card? Which team are they in? Why? What time was it awarded?
+1. How many red cards? Who got the card? Which team are they in? Why? What time was it awarded?

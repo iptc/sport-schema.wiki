@@ -6,10 +6,11 @@ Here is where we are collecting our work towards "the next generation of SportsM
 
 Please add your name and/or fix your details here.
 
-Paul Kelly - product consultant, lead of Sports Content Working Group
-Silver Oliver - data architect at Data Language
-Jim Howard - product consultant
-Paul Wilton - data architect at Data Language
+* Paul Kelly - product consultant, lead of Sports Content Working Group
+* Silver Oliver - data architect at Data Language
+* Jim Howard - product consultant
+* Paul Wilton - data architect at Data Language
+* Brendan Quinn - Managing Director at IPTC
 
 ## Background and motivation
 

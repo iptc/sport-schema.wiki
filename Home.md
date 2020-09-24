@@ -39,3 +39,7 @@ Initial attempts with RDF model using Turtle format
 [Turtle and SPARQL samples](https://github.com/iptc/sport-model/tree/develop/samples)
 
 ### Design Approaches
+
+#### Generic versus Specific
+
+##### Generic Pros and Cons

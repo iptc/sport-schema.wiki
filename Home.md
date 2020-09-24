@@ -42,4 +42,10 @@ Initial attempts with RDF model using Turtle format
 
 #### Generic versus Specific
 
-##### Generic Pros and Cons
+##### Generic
+
+##### Specific
+
+* brevity
+* data types
+* IDs readymade

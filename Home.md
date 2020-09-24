@@ -31,6 +31,8 @@ We are using these to define the scope and prioritise our work and to explore th
 * plays well with other vocabularies
 * works on the web (i.e. schema.org)
 * can generalize and map other proprietary formats (IOC, OPTA, STATS, etc.)
+* plays well with current dev tech (i.e. GraphQL)
+* flexible regarding format (json, xml, ttl, etc.)
 
 ## Modelling and Format
 

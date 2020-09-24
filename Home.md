@@ -49,5 +49,5 @@ Initial attempts with RDF model using Turtle format
 ##### Specific
 
 * brevity (data and query code)
-* data types
+* data typing
 * IDs readymade

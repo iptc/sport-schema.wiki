@@ -16,7 +16,7 @@ Please add your name and/or fix your details here.
 
 We (mostly Jim Howard) have developed a document showing what could be done with a semantic sports model in the future.
 
-(link here)
+[IPTC Sport Development](https://docs.google.com/document/d/1EjWV0v8PFO1dNKg2xQHkmiYA_Q2-3Jrpj0wkKk2xzeQ/edit?usp=sharing)
 
 ## Use Cases
 
@@ -25,3 +25,17 @@ To help prioritise our development, we have developed some use cases - mostly sa
 We are using these to define the scope and prioritise our work and to explore the complexity of different implementation options. 
 
 (link here)
+
+## Requirements
+
+* plays well with other vocabularies
+* works on the web (i.e. schema.org)
+* can generalize and map other proprietary formats (IOC, OPTA, STATS, etc.)
+
+## Modelling and Format
+
+Initial attempts with RDF model using Turtle format
+
+[Turtle and SPARQL samples](https://github.com/iptc/sport-model/tree/develop/samples)
+
+### Design Approaches

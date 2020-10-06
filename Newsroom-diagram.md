@@ -1,1 +1,1 @@
-![Newsroom diagram V1](https://github.com/Speckled-Digital/newsroom)
+[Newsroom diagram V1](https://github.com/Speckled-Digital/newsroom)

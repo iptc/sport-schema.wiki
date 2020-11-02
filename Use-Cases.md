@@ -101,12 +101,9 @@ B. Quinn (Melbourne FC)....9
 
 This happens frequently - either a goalscorer was named incorrectly in football or the wrong person was named as a substitute etc
 
-Eg 
-
-Harry Kane was named as the goalscorer in the 85th minute of a Spurs v West Ham EPL match
-
+1. Eg Harry Kane was named as the goalscorer in the 85th minute of a Spurs v West Ham EPL match
 After a VAR review in the 87th minute, a correction is sent through from Opta saying it has been designated an own goal.
 
-As a Football Editor, I need the data model to cope with multiple corrections to data sent to us from external suppliers, 
+1. As a Football Editor, I need the data model to cope with multiple corrections to data sent to us from external suppliers, 
 during the course of a match and post match.
 So I can ensure we are showing the correct information to users

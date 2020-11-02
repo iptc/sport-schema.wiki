@@ -95,3 +95,18 @@ B. Quinn (Melbourne FC)....9
 1. Who scored? At what time?
 1. How many yellow cards? Who got the card? Which team are they in? Why? What time was it awarded?
 1. How many red cards? Who got the card? Which team are they in? Why? What time was it awarded?
+
+## Corrections
+1. How does the model cope, if the data supplier makes a mistake and sends through a correction several minutes after the original data was published?
+
+This happens frequently - either a goalscorer was named incorrectly in football or the wrong person was named as a substitute etc
+
+Eg 
+
+Harry Kane was named as the goalscorer in the 85th minute of a Spurs v West Ham EPL match
+
+After a VAR review in the 87th minute, a correction is sent through from Opta saying it has been designated an own goal.
+
+As a Football Editor, I need the data model to cope with multiple corrections to data sent to us from external suppliers, 
+during the course of a match and post match.
+So I can ensure we are showing the correct information to users

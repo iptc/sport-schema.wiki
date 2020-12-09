@@ -107,3 +107,18 @@ After a VAR review in the 87th minute, a correction is sent through from Opta sa
 1. As a Football Editor, I need the data model to cope with multiple corrections to data sent to us from external suppliers, 
 during the course of a match and post match.
 So I can ensure we are showing the correct information to users
+
+Example December 2020
+PSG v Istanbul Basaksehir Champions league match was abandoned 14 mins into the match and then rescheduled for the next day: 
+https://www.bbc.co.uk/sport/football/55242656
+
+https://www.bbc.co.uk/sport/football/55219529
+The incident happened just 14 minutes into the Group H tie, which was still goalless.
+
+The match will recommence on Wednesday from the 14th minute. Kick-off will be at 17:55 GMT.
+
+From a data POV, I am not sure whether the match ID is the same over both days, with different kick off times etc 
+
+or the initial match was defined as abandoned and a new match ID was issued for the rescheduled match. 
+
+

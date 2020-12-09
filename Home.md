@@ -14,17 +14,15 @@ Please add your name and/or fix your details here.
 
 ## Background and motivation
 
-We (mostly Jim Howard) have developed a document showing what could be done with a semantic sports model in the future.
+We (mostly Jim Howard) have developed a document showing what could be done with a semantic sports model in the future:
 
-[IPTC Sport Development](https://docs.google.com/document/d/1EjWV0v8PFO1dNKg2xQHkmiYA_Q2-3Jrpj0wkKk2xzeQ/edit?usp=sharing)
+Read it here: [IPTC Sport Development](https://docs.google.com/document/d/1EjWV0v8PFO1dNKg2xQHkmiYA_Q2-3Jrpj0wkKk2xzeQ/edit?usp=sharing)
 
-## Use Cases
+## [Use Cases](Use-Cases)
 
-To help prioritise our development, we have developed some use cases - mostly sample questions that people would want to ask of sports data.
+To help prioritise our development, we have developed some [Use Cases](Use-Cases) - mostly sample questions that people would want to ask of sports data.
 
 We are using these to define the scope and prioritise our work and to explore the complexity of different implementation options. 
-
-(link here)
 
 ## Requirements
 

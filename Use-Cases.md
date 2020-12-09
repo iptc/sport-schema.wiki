@@ -108,7 +108,7 @@ After a VAR review in the 87th minute, a correction is sent through from Opta sa
 during the course of a match and post match.
 So I can ensure we are showing the correct information to users
 
-Example December 2020
+1. Real world example - December 2020
 PSG v Istanbul Basaksehir Champions league match was abandoned 14 mins into the match and then rescheduled for the next day: 
 https://www.bbc.co.uk/sport/football/55242656
 

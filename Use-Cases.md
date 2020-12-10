@@ -28,42 +28,42 @@ At the moment, this is just basic facts rather than looking at more analysis and
 1. What is the players position in the given match/lineup? Eg Defender, GK etc 
 
 ## Competition-specific use cases
-1. What are the teams in a competition or league? (treat competition and league as the same for now, they may become different later) +
-2. Competition/tournament structures in football: +
-Premier League - League competition +
-FA Cup - Knockout comp +
-Champions League - Mini league followed by knockout +
-World Cup - Mini league followed by knockout +
-Bundesliga - League competition +
-Serie A  - League competition +
-MLS - Mini leagues followed by knockout +
-Championship - League followed by knockout (playoffs) 
-3. Competition/tournament structures in other sports: +
-NFL - Mini leagues followed by knockout +
-NBA - Mini leagues followed by knockout + 
-NHL - Mini leagues followed by knockout +
-Premiership Rugby - League followed by knockout (playoffs) +
-7s rugby - Mini leagues followed by knockout +
-NRL - League followed by knockout (playoffs) +
-6 Nations - League competition +
-Olympic Hockey - Mini leagues followed by knockout +
-Tennis ATP and WTA - Knockout comp +
-F1 - League comp +
-I am sure there are a few more to apply this to.
-1. Table - What is the current standings of a given competition/league?
-1. Fixtures - What is the schedule of a given competition/league - upcoming matches? 
-1. Results - What are the results of all previous matches played in this competition this season?
-1. Match Result: Which team won? Was it a draw? What team lost?
-1. What was the result the last time these two teams met? In this competition? 
-1. Total amount of goals in the comp
-1. Who scored the goals in this competition? e.g. +
+1. What are the teams in a competition or league? (treat competition and league as the same for now, they may become different later)
+2. Competition/tournament structures in football:
+  * Premier League - League competition
+  * FA Cup - Knockout comp
+  * Champions League - Mini league followed by knockout
+  * World Cup - Mini league followed by knockout
+  * Bundesliga - League competition
+  * Serie A  - League competition
+  * MLS - Mini leagues followed by knockout
+  * Championship - League followed by knockout (playoffs)
+3. Competition/tournament structures in other sports:
+  * NFL - Mini leagues followed by knockout
+  * NBA - Mini leagues followed by knockout
+  * NHL - Mini leagues followed by knockout
+  * Premiership Rugby - League followed by knockout (playoffs)
+  * 7s rugby - Mini leagues followed by knockout
+  * NRL - League followed by knockout (playoffs)
+  * 6 Nations - League competition
+  * Olympic Hockey - Mini leagues followed by knockout
+  * Tennis ATP and WTA - Knockout comp
+  * F1 - League comp
+  * I am sure there are a few more to apply this to.
+4. Table - What is the current standings of a given competition/league?
+5. Fixtures - What is the schedule of a given competition/league - upcoming matches? 
+6. Results - What are the results of all previous matches played in this competition this season?
+7. Match Result: Which team won? Was it a draw? What team lost?
+8. What was the result the last time these two teams met? In this competition? 
+9. Total amount of goals in the comp
+10. Who scored the goals in this competition? e.g. +
 S. Oliver (Lewes Town)....12 +
 P. Kelly (Toronto FC).....11 +
 B. Quinn (Melbourne FC)....9
-1. Who scored the most goals in this competition?
-1. Total amount of yellow cards
-1. Total amount of red cards
-1. Handling changes to fixtures and lineups: fixtures can change times and dates due to TV schedules, weather and pandemics.
+11. Who scored the most goals in this competition?
+12. Total amount of yellow cards
+13. Total amount of red cards
+14. Handling changes to fixtures and lineups: fixtures can change times and dates due to TV schedules, weather and pandemics.
 
 ## Individual Player-level use cases
 1. Was this player in the starting line up?
@@ -97,28 +97,16 @@ B. Quinn (Melbourne FC)....9
 1. How many red cards? Who got the card? Which team are they in? Why? What time was it awarded?
 
 ## Corrections
-1. How does the model cope, if the data supplier makes a mistake and sends through a correction several minutes after the original data was published?
-
+1. How does the model cope, if the data supplier makes a mistake and sends through a correction several minutes after the original data was published? +
 This happens frequently - either a goalscorer was named incorrectly in football or the wrong person was named as a substitute etc
-
-1. Eg Harry Kane was named as the goalscorer in the 85th minute of a Spurs v West Ham EPL match
+1. Eg Harry Kane was named as the goalscorer in the 85th minute of a Spurs v West Ham EPL match +
 After a VAR review in the 87th minute, a correction is sent through from Opta saying it has been designated an own goal.
-
 1. As a Football Editor, I need the data model to cope with multiple corrections to data sent to us from external suppliers, 
-during the course of a match and post match.
+during the course of a match and post match. + 
 So I can ensure we are showing the correct information to users
-
 1. Real world example - December 2020
 PSG v Istanbul Basaksehir Champions league match was abandoned 14 mins into the match and then rescheduled for the next day: 
 https://www.bbc.co.uk/sport/football/55242656
-
 https://www.bbc.co.uk/sport/football/55219529
-The incident happened just 14 minutes into the Group H tie, which was still goalless.
-
-The match will recommence on Wednesday from the 14th minute. Kick-off will be at 17:55 GMT.
-
-From a data POV, I am not sure whether the match ID is the same over both days, with different kick off times etc 
-
+The incident happened just 14 minutes into the Group H tie, which was still goalless. The match will recommence on Wednesday from the 14th minute. Kick-off will be at 17:55 GMT. From a data POV, I am not sure whether the match ID is the same over both days, with different kick off times etc 
 or the initial match was defined as abandoned and a new match ID was issued for the rescheduled match. 
-
-

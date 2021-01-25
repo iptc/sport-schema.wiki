@@ -1,12 +1,14 @@
 # IPTC Sports Ontology - design considerations
 
+While working on the RDF model for sports, we have been considering whether to design the model as a "**generic model**" with few defined properties and liberal use of controlled vocabularies and literals to handle the needs of different sports, versus a "**domain-specific model**" with defined properties for each aspect of each sport.
+
 Conclusion of brainstorm: 
 
-IF we think we can manage the authority of the models without getting drawn into an ontology world of pain then the domain specific option has more weighted benefits. Assuming users want to do more than just render stats on a page. 
+IF we think we can manage the authority of the models without getting drawn into an ontology world of pain then the domain-specific option has more weighted benefits. Assuming users want to do more than just render stats on a page. 
 
-This will also be dependent on us being able to abstract properties up to high level groupings: sport, teams sport, ball sport, then football for example. Which I think we can. Other caveat is find a nice way to handle units because could be really ugly in domain specific version.
+This will also be dependent on us being able to abstract properties up to high level groupings: sport, teams sport, ball sport, then football for example. Which I think we can. Other caveat is that we need to find a nice way to handle units because this aspect could be really ugly in domain specific version.
 
-Notes on pros and cons follow. Not equally weighted.
+Notes on pros and cons follow. Note that the considerations are not equally weighted.
 
 ## Generic
 
@@ -54,47 +56,53 @@ Weakness of schema.org is lack of consistency around quality, patterns and appro
 * Lots of plugins/domain specific models
 * Design authority
 * Potential to get more and more complex:
-do you have a property for a score at half time or model halves?
-Halftime score in SportsML is a combination of event-status (intermission) and period-value (2) and current score. I suppose that state can also be conveyed in this format?
+  * do we have a property for a score at half time? or do we model the concept of halves?
+    * Halftime score in SportsML is a combination of event-status (intermission) and period-value (2) and current score. I suppose that state can also be conveyed in this format?
 
 ## clarification of units, and measurement system via some data sidecar  that describes the semantic stats
-  <EFBO1059986-TFBB13> a sport:AthletePerformance ;
-      sport:performedBy <TFBB13> ;    
-      sport:powerToWeightRatio "4"^^xsd:integer ;
-      sport:cyclistPeakPowerOutput "230.6"^^xsd:decimal ;
-      sport:cyclistAvergePowerOutput "205.8"^^xsd:decimal ;
-    sport:unitsDefinition <units-definition-1> .
-  <units-definition-1> a sport:UnitsDefinition ;
-    sport:measurementSystem  <metric> ;
-    sport:propertyUnits (
-      sport:propertyKey "powerToWeightRatio" ;
-      sport:propertyUnits <ratio> .      
-    ),
-    (
-      sport:propertyKey "cyclistPeakPowerOutput" ;
-      sport:propertyUnits <watts> .      
-    ),
-    (
-      sport:propertyKey "cyclistAvergePowerOutput" ;
-      sport:propertyUnits <watts> .      
-    ).
+
+    <EFBO1059986-TFBB13> a sport:AthletePerformance ;
+        sport:performedBy <TFBB13> ;
+        sport:powerToWeightRatio "4"^^xsd:integer ;
+        sport:cyclistPeakPowerOutput "230.6"^^xsd:decimal ;
+        sport:cyclistAvergePowerOutput "205.8"^^xsd:decimal ;
+        sport:unitsDefinition <units-definition-1> .
+
+    <units-definition-1> a sport:UnitsDefinition ;
+        sport:measurementSystem  <metric> ;
+        sport:propertyUnits (
+            sport:propertyKey "powerToWeightRatio" ;
+            sport:propertyUnits <ratio> .
+        ),
+        (
+            sport:propertyKey "cyclistPeakPowerOutput" ;
+            sport:propertyUnits <watts> .
+        ),
+        (
+            sport:propertyKey "cyclistAvergePowerOutput" ;
+            sport:propertyUnits <watts> .
+        ).
+
 ## clarification of units via rule of thumb property naming convention
-   <EFBO1059986-TFBB13> a sport:AthletePerformance ;
-       sport:performedBy <TFBB13> ;    
-       sport:powerToWeightRatio "4"^^xsd:integer ;
-       sport:cyclistPeakPowerOutput "230.6"^^xsd:decimal ;
-       sport:cyclistPeakPowerOutputUnits <watts> ;
-       sport:cyclistAvergePowerOutput "205.8"^^xsd:decimal ;
-       sport:cyclistAvergePowerOutputUnits <watts> .
+
+    <EFBO1059986-TFBB13> a sport:AthletePerformance ;`
+        sport:performedBy <TFBB13> ;    `
+        sport:powerToWeightRatio "4"^^xsd:integer ;`
+        sport:cyclistPeakPowerOutput "230.6"^^xsd:decimal ;`
+        sport:cyclistPeakPowerOutputUnits <watts> ;`
+        sport:cyclistAvergePowerOutput "205.8"^^xsd:decimal ;`
+        sport:cyclistAvergePowerOutputUnits <watts> .`
+
 ## units provided in the already reiifed Stat
-<stat-3> rdf:type sport:Statistic ;
-    statisticProperty <cyclistPeakPowerOutput> ;
-    value "230.6" ;
-  datatype "decimal" ;
-  units <watts> .
+
+    <stat-3> rdf:type sport:Statistic ;
+        statisticProperty <cyclistPeakPowerOutput> ;
+        value "230.6" ;
+        datatype "decimal" ;
+        units <watts> .
 
 
-Patterns for updating RDF
+## Patterns for updating RDF
 
 This should really read sending updated or modified stats package payloads. The serialisation of data should make little difference.
 

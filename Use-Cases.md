@@ -1,11 +1,9 @@
 # IPTC Sport Model Use Cases
 
-To manage scope, this is all specific to one competition (Premier League) for now.
-
-At the moment, this is just basic facts rather than looking at more analysis and percentages.
+To manage scope, these use cases are restricted to team sports for now. The questions are for data already available within the samples, not derivative post-processing or analysis.
 
 ## Team-specific use cases
-1. Who are the players in a given team? (This has several variations, as below)
+1. Who plays for the team? (This has several variations, as below)
 1. Who are the actual starting XI players ("lineup") for a specific match plus substitutes (subs amounts can vary depending on competition)
 1. Who is the "Match squad", the people who were chosen to play in a given match?
 1. Overall season Premier League Squad for a team (Note: this can be changed for different competitions)

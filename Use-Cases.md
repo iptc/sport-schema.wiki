@@ -1,98 +1,68 @@
 # IPTC Sport Model Use Cases
 
-To manage scope, these use cases are restricted to team sports for now. The questions are for data already available within the samples, not derivative post-processing or analysis.
+To manage scope, these use cases are restricted to team sports for now. The questions are for data directly available within the samples, not derivative post-processing or analysis.
 
-## Team-specific use cases
-1. Who plays for the team? (This has several variations, as below)
-1. Who are the actual starting XI players ("lineup") for a specific match plus substitutes (subs amounts can vary depending on competition)
-1. Who is the "Match squad", the people who were chosen to play in a given match?
-1. Overall season Premier League Squad for a team (Note: this can be changed for different competitions)
-1. Who won a particular match?
-1. What was the result of a particular match?
-1. How many games has the team played this season so far?
-1. How many games has the team won?
-1. How many games has the team lost?
-1. How many games has the team drawn?
-1. How many goals has the team scored in the current season?
-1. Who scored the goals for this team in the current season?
-1. Handling corrections: sometimes the data companies make mistakes on who scored and corrections are sent out.
-1. Handling "dubious goals panel" making corrections post match
-1. How many goals has the team conceded?
-1. How many clean sheets has the team kept? (i.e. a game played with no goals being scored against the team)
-1. How many penalties has the team conceded?
-1. How many yellow cards has the team received?
-1. How many red cards has the team received?
-1. And who got the red cards?
-1. What is the players position in the given match/lineup? Eg Defender, GK etc 
+Use cases are divided among scope (event, season, all-time) and sub-divided by entity (player, team, league).
 
-## Competition-specific use cases
-1. What are the teams in a competition or league? (treat competition and league as the same for now, they may become different later)
-2. Competition/tournament structures in football:
-  * Premier League - League competition
-  * FA Cup - Knockout comp
-  * Champions League - Mini league followed by knockout
-  * World Cup - Mini league followed by knockout
-  * Bundesliga - League competition
-  * Serie A  - League competition
-  * MLS - Mini leagues followed by knockout
-  * Championship - League followed by knockout (playoffs)
-3. Competition/tournament structures in other sports:
-  * NFL - Mini leagues followed by knockout
-  * NBA - Mini leagues followed by knockout
-  * NHL - Mini leagues followed by knockout
-  * Premiership Rugby - League followed by knockout (playoffs)
-  * 7s rugby - Mini leagues followed by knockout
-  * NRL - League followed by knockout (playoffs)
-  * 6 Nations - League competition
-  * Olympic Hockey - Mini leagues followed by knockout
-  * Tennis ATP and WTA - Knockout comp
-  * F1 - League comp
-  * I am sure there are a few more to apply this to.
-4. Table - What is the current standings of a given competition/league?
-5. Fixtures - What is the schedule of a given competition/league - upcoming matches? 
-6. Results - What are the results of all previous matches played in this competition this season?
-7. Match Result: Which team won? Was it a draw? What team lost?
-8. What was the result the last time these two teams met? In this competition? 
-9. Total amount of goals in the comp
-10. Who scored the goals in this competition? e.g. +
-S. Oliver (Lewes Town)....12 +
-P. Kelly (Toronto FC).....11 +
-B. Quinn (Melbourne FC)....9
-11. Who scored the most goals in this competition?
-12. Total amount of yellow cards
-13. Total amount of red cards
-14. Handling changes to fixtures and lineups: fixtures can change times and dates due to TV schedules, weather and pandemics.
+# All time 
 
-## Individual Player-level use cases
+## Player
+1. Career stats (Goals, assists, etc.)
+1. Biographical details (Height, weight, nationality, place and date of birth, etc.)
+
+## Team
+1. Overall record
+1. Championships/Competitions won
+
+# Season Questions 
+
+## Player
+1. Season stats (Goals, assists, etc.)
+
+## Team
+1. Who plays for the team? (Includes jersey number, position, etc.)
+1. What is the team's record so far? (Games played, wins, losses, ties, clean sheets/shutouts, etc.)
+1. Scoring for and against in current season?
+1. Player season stats? (Goals, assists, minutes-played, games started, sub-ins, touches, passes, etc.)
+1. How many penalty shots against and allowed?
+1. Infractions committed, broken down by type (yellow/red, fouls, TK, particular for other sports)
+
+## League
+1. What are the current standings? (Includes games played, wins, losses, ties, etc.)
+1. Who is the scoring leader?
+1. Who are the top 20 scorers?
+1. What is the full league schedule (including fixtures and results)?
+1. What are the teams in a competition or league?
+1. Infractions leaders
+1. What is the structure of the seasonal competition? (league competition, regular and post-season, groups/knockout, etc.)
+
+# Event Questions 
+
+## Player
 1. Was this player in the starting line up?
-1. Was this player a sub in the starting line up?
-1. How many minutes did this player play in a specific match?
-1. How many minutes has this player played across the whole season? In this competition (e.g. the premier league)?
+1. How many minutes did this player play?
 1. Did this player score a goal?
-1. How was this player's goal scored? (Shot, left foot, right foot, Header, Penalty, freekick)
-1. Did the player ‘assist’ a goal?
-1. Was the player substituted? - Y/N and time they went off
-1. Was this player given a yellow card? what for?
-1. Was this player given a red card? What for? was it a straight Red card or 2 x yellow = red?
-1. How many matches did they play in? (This season)
-1. How many matches did they start? (This season)
-1. How many matches were they subs in? (This season)
-1. What is the squad (shirt) number? (This season)
-1. What is the players position? (Eg Defender, GK etc)
-1. Stretch: we could do something about touches, passes etc 
+1. What type of goal? (Penalty, freekick, power-play, three-pointer, field goal, etc.)
+1. What method of goal? (Header, left foot, rush, pass, etc.)
+1. Did the player assist a goal?
+1. Was the player substituted? - Y/N and time they went off (NB: this is same as "1. Who were the subs for each team in this match?" Right?
+1. Was this penalized and what for? (Includes penalty level: straight red, major, minor, etc. Includes time)
 
-## Individual Match-level use cases
+## Team
+1. What is the starting lineup? (including position slated)
+1. Which team won the game?
+1. What was the score of the game?
+1. Who were the substitutes and positions played? (baseball, soccer, American football)
+1. Who got penalized?
+
+## League
+1. What are the current scores? (Scoreboard)
+1. What is the current status of an event (pre-, mid-, post-, postponed, suspended, canceled, etc.)
 1. What was the result the last time these two teams met? Across all competitions this season 
 1. Where is this match being played?
-1. What time is the kick off for this match?
-1. Who is the referee for this match?
-1. What's the starting line ups for each team in this match?
-1. Who were the subs for each team in this match?
+1. What time does game begin?
+1. Who are the referees?
 1. What was the attendance for this match?
-1. What was the result for this match? Which team won? Was it a draw? What team lost?
-1. Who scored? At what time?
-1. How many yellow cards? Who got the card? Which team are they in? Why? What time was it awarded?
-1. How many red cards? Who got the card? Which team are they in? Why? What time was it awarded?
 
 ## Corrections
 1. How does the model cope, if the data supplier makes a mistake and sends through a correction several minutes after the original data was published? +

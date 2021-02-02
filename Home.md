@@ -2,12 +2,17 @@
 
 Here is where we are collecting our work towards "the next generation of SportsML", which may not even be called SportsML any more...
 
+## Scope
+
+We are creating an RDF model that represents schedules, statistics and results for all levels of all sports, for both human and machine consumption.
+
 ## Participants
 
 Please add your name and/or fix your details here.
 
 * Paul Kelly - product consultant, lead of Sports Content Working Group
 * Silver Oliver - data architect at Data Language
+* Nathan Matten - XML Team
 * Jim Howard - product consultant
 * Paul Wilton - data architect at Data Language
 * Brendan Quinn - Managing Director at IPTC

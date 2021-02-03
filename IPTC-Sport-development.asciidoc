@@ -1,3 +1,5 @@
+_Taken from the design document originally written by Jim Howard, with suggestions and contributions from the IPTC Sports Content Working Group._
+
 # IPTC Sport development
 https://iptc.org/standards/sportsml-g2/
 

@@ -1,24 +1,25 @@
-Back in ...
+There have been several attempts to add a comprehensive set of sports classes and properties to schema.org. IPTC was involved in some of these.
 
 https://www.w3.org/wiki/WebSchemas/Sports
 
-2012 proposal
+## 2012 proposal
+
 See PDF proposed to W3C: https://www.w3.org/wiki/images/8/87/Schema-sports-vocabulary-final_20120301.pdf
 Classes:
-Thing > Organization > SportsAssociation
-Thing > Organization > SportsTeam
-Thing > Person > SportsAthlete
-Thing > Person > SportsAthlete/Baseball
-Thing > Person > SportsAthlete/Football
-Thing > Event > SportsEvent > SportsMatch
-Thing > Event > SportsEvent > SportsMatch/Baseball.
-Thing > Event > SportsEvent > SportsPeriod
-Thing > Event > SportsEvent > SportsPeriod/Baseball
-Thing > Event > SportsEvent > SportsPeriod/Football
-Thing > Event > SportsEvent > SportsSeries
-Thing > Intangible > Sports > SportsStat
-Thing > Intangible > Sports > SportsStandings
-Thing > Intangible > Sports > SportsMatchCompetitor
+* Thing > Organization > SportsAssociation
+* Thing > Organization > SportsTeam
+* Thing > Person > SportsAthlete
+* Thing > Person > SportsAthlete/Baseball
+* Thing > Person > SportsAthlete/Football
+* Thing > Event > SportsEvent > SportsMatch
+* Thing > Event > SportsEvent > SportsMatch/Baseball.
+* Thing > Event > SportsEvent > SportsPeriod
+* Thing > Event > SportsEvent > SportsPeriod/Baseball
+* Thing > Event > SportsEvent > SportsPeriod/Football
+* Thing > Event > SportsEvent > SportsSeries
+* Thing > Intangible > Sports > SportsStat
+* Thing > Intangible > Sports > SportsStandings
+* Thing > Intangible > Sports > SportsMatchCompetitor
 
 and a series of data type classes: SportsGender (enumeration), 
 
@@ -35,6 +36,6 @@ positions, with each combination being finite and varied in length. Roles enable
 describing this type of relationship."
 
 Changes proposed:
-New class "CompetitionEvent" introduced as *parent* of SportsEvent (to support things like beauty contests)
-Thing > Event > CompetitionEvent > SportsEvent
+* New class "CompetitionEvent" introduced as *parent* of SportsEvent (to support things like beauty contests)
+* Thing > Event > CompetitionEvent > SportsEvent
 ...

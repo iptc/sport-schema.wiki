@@ -39,3 +39,7 @@ Changes proposed:
 * New class "CompetitionEvent" introduced as *parent* of SportsEvent (to support things like beauty contests)
 * Thing > Event > CompetitionEvent > SportsEvent
 ...
+
+Schema.org 1.92 https://schema.org/docs/releases.html#v1.92 in December 2014 had the following changes:
+* Thing > Organization > **https://schema.org/SportsOrganization** > SportsTeam - "representing sports organizations, including sports teams, governing bodies, and sports associations."
+* "Added a sport property to indicate the associated sport(s) for a SportsOrganization; also added coach and athlete properties. Added numberedPosition property to OrganizationRole. Added homeTeam and awayTeam properties to SportsEvent, alongside a super-property of those, competitor."

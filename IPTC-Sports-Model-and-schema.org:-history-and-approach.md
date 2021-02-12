@@ -23,7 +23,7 @@ Classes:
 
 and a series of data type classes: SportsGender (enumeration), 
 
-2014 proposal:
+## 2014 proposal
 
 Dan Brickley took previous work between ESPN and Google and worked from there towards a sports vocabulary proposal.
 
@@ -39,6 +39,8 @@ Changes proposed:
 * New class "CompetitionEvent" introduced as *parent* of SportsEvent (to support things like beauty contests)
 * Thing > Event > CompetitionEvent > SportsEvent
 ...
+
+## 2014 actual changes
 
 Schema.org 1.92 https://schema.org/docs/releases.html#v1.92 in December 2014 had the following changes:
 * Thing > Organization > **https://schema.org/SportsOrganization** > SportsTeam - "representing sports organizations, including sports teams, governing bodies, and sports associations."

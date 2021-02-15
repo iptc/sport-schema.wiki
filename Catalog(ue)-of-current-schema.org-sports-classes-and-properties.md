@@ -2,56 +2,56 @@ An extract of all sports-related classes currently in schema.org (as of 11.0, re
 
 Generic parent classes are included where they are needed to show the hierarchy of sports classes.
 
-* Thing
-  * Action
-    * AchieveAction
-      * WinAction
-      * LoseAction
-      * TieAction
-    * ControlAction
-      * ResumeAction
-      * SuspendAction
-    * PlayAction (relevant or not??)
-    * TradeAction (for player swaps / transfers?? BuyAction and SellAction are children)
-  * CreativeWork
-    * Article
-      * NewsArticle (with children, but none relevant to us)
-      * Report
-    * MediaObject
-      * ImageObject (??)
-      * VideoObject (there's also Clip which might be useful for short videos eg of goals??)
-  * Event
-    * EventSeries
-    * SportsEvent (no children, as yet)
-  * Intangible
-    * Audience (??)
-    * DefinedTerm
-      * CategoryCode (??)
-    * Enumeration
+* [Thing](https://www.schema.org/Thing)
+  * [Action](https://www.schema.org/Action)
+    * [AchieveAction](https://www.schema.org/AchieveAction)
+      * [WinAction](https://www.schema.org/WinAction)
+      * [LoseAction](https://www.schema.org/LoseAction)
+      * [TieAction](https://www.schema.org/TieAction)
+    * [ControlAction](https://www.schema.org/ControlAction)
+      * [ResumeAction](https://www.schema.org/ResumeAction)
+      * [SuspendAction](https://www.schema.org/SuspendAction)
+    * [PlayAction](https://www.schema.org/PlayAction) (relevant or not??)
+    * [TradeAction](https://www.schema.org/TradeAction) (for player swaps / transfers?? BuyAction and SellAction are children)
+  * [CreativeWork](https://www.schema.org/CreativeWork)
+    * [Article](https://www.schema.org/Article)
+      * [NewsArticle](https://www.schema.org/NewsArticle) (with children, but none relevant to us)
+      * [Report](https://www.schema.org/Report)
+    * [MediaObject](https://www.schema.org/MediaObject)
+      * [ImageObject](https://www.schema.org/ImageObject) (??)
+      * [VideoObject](https://www.schema.org/VideoObject) (there's also Clip which might be useful for short videos eg of goals??)
+  * [Event](https://www.schema.org/Event)
+    * [EventSeries](https://www.schema.org/EventSeries)
+    * [SportsEvent](https://www.schema.org/SportsEvent) (no children, as yet)
+  * [Intangible](https://www.schema.org/Intangible)
+    * [Audience](https://www.schema.org/Audience) (??)
+    * [DefinedTerm](https://www.schema.org/DefinedTerm)
+      * [CategoryCode](https://www.schema.org/CategoryCode) (??)
+    * [Enumeration](https://www.schema.org/Enumeration)
       * Lots of child terms... 
-      * EventAttendanceModeEnumeration (offline vs online)
-      * StatusEnumeration
-        * EventStatusType (cancelled, postponed, rescheduled, etc)
-    * Quantity
-      * Distance
-      * Duration
-      * Mass (weight categories??)
-    * Role
-      * OrganizationRole (EmployeeRole is only child, could we put "Player" etc under here?)
-      * PerformanceRole
-    * Series
-      * EventSeries (also child of Event)
-  * Organization
-    * LocalBusiness  
-      * SportsActivityLocation 
-        * BowlingAlley
-        * ExerciseGym
-        * GolfCourse
-        * HealthClub
-        * PublicSwimmingPool
-        * SkiResort
-        * SportsClub
-        * StadiumOrArena
-        * TennisComplex
-    * SportsOrganization  
-      * SportsTeam
+      * [EventAttendanceModeEnumeration](https://www.schema.org/EventAttendanceModeEnumeration) (offline vs online)
+      * [StatusEnumeration](https://www.schema.org/StatusEnumeration)
+        * [EventStatusType](https://www.schema.org/EventStatusType) (cancelled, postponed, rescheduled, etc)
+    * [Quantity](https://www.schema.org/Quantity)
+      * [Distance](https://www.schema.org/Distance)
+      * [Duration](https://www.schema.org/Duration)
+      * [Mass](https://www.schema.org/Mass) (weight categories??)
+    * [Role](https://www.schema.org/Role)
+      * [OrganizationRole](https://www.schema.org/OrganizationRole) (EmployeeRole is only child, could we put "Player" etc under here?)
+      * [PerformanceRole](https://www.schema.org/PerformanceRole)
+    * [Series](https://www.schema.org/Series)
+      * [EventSeries](https://www.schema.org/EventSeries) (also child of Event)
+  * [Organization](https://www.schema.org/Organization)
+    * [LocalBusiness](https://www.schema.org/LocalBusiness)
+      * [SportsActivityLocation](https://www.schema.org/SportsActivityLocation)
+        * [BowlingAlley](https://www.schema.org/BowlingAlley)
+        * [ExerciseGym](https://www.schema.org/ExerciseGym)
+        * [GolfCourse](https://www.schema.org/GolfCourse)
+        * [HealthClub](https://www.schema.org/HealthClub)
+        * [PublicSwimmingPool](https://www.schema.org/PublicSwimmingPool)
+        * [SkiResort](https://www.schema.org/SkiResort)
+        * [SportsClub](https://www.schema.org/SportsClub)
+        * [StadiumOrArena](https://www.schema.org/StadiumOrArena)
+        * [TennisComplex](https://www.schema.org/TennisComplex)
+    * [SportsOrganization](https://www.schema.org/SportsOrganization)
+      * [SportsTeam](https://www.schema.org/SportsTeam)

@@ -3,22 +3,22 @@ An extract of all sports-related classes currently in schema.org (as of 11.0, re
 Generic parent classes are included where they are needed to show the hierarchy of sports classes.
 
 * [Thing](https://www.schema.org/Thing)
-  * [Action](https://www.schema.org/Action)
-    * [AchieveAction](https://www.schema.org/AchieveAction)
-      * [WinAction](https://www.schema.org/WinAction)
-      * [LoseAction](https://www.schema.org/LoseAction)
-      * [TieAction](https://www.schema.org/TieAction)
-    * [ControlAction](https://www.schema.org/ControlAction)
-      * [ResumeAction](https://www.schema.org/ResumeAction)
-      * [SuspendAction](https://www.schema.org/SuspendAction)
-    * [PlayAction](https://www.schema.org/PlayAction) (relevant or not??)
-    * [TradeAction](https://www.schema.org/TradeAction) (for player swaps / transfers?? BuyAction and SellAction are children)
+  * [Action](https://www.schema.org/Action) - "An action performed by a direct agent and indirect participants upon a direct object." Properties include agent, instrument, location, object ("The object upon which the action is carried out"), participant ("Other co-agents that participated in the action indirectly"), startTime, endTime, actionStatus.
+    * [AchieveAction](https://www.schema.org/AchieveAction) - "The act of accomplishing something via previous efforts. It is an instantaneous action rather than an ongoing process."
+      * [WinAction](https://www.schema.org/WinAction) - "The act of achieving victory in a competitive activity." Only property is "loser" (the winner is "agent" property, inherited from Action)
+      * [LoseAction](https://www.schema.org/LoseAction) - "The act of being defeated in a competitive activity." Property is "winner"
+      * [TieAction](https://www.schema.org/TieAction) - "The act of reaching a draw in a competitive activity." No properties defined.
+    * [ControlAction](https://www.schema.org/ControlAction) - "An agent controls a device or application." Not quite the same as suspending a football match...?
+      * [ResumeAction](https://www.schema.org/ResumeAction) - "The act of resuming a device or application which was formerly paused (e.g. resume music playback or resume a timer)."
+      * [SuspendAction](https://www.schema.org/SuspendAction) - "The act of momentarily pausing a device or application (e.g. pause music playback or pause a timer)."
+    * [PlayAction](https://www.schema.org/PlayAction) - "The act of playing/exercising/training/performing for enjoyment, leisure, recreation, Competition or exercise." Properties audience and event. Relevant or not?
+    * [TradeAction](https://www.schema.org/TradeAction) - "The act of participating in an exchange of goods and services for monetary compensation. An agent trades an object, product or service with a participant in exchange for a one time or periodic payment." Properties are price, priceCurrency and priceSpecification (could be used for player swaps / transfers?? BuyAction and SellAction are children)
   * [CreativeWork](https://www.schema.org/CreativeWork)
     * [Article](https://www.schema.org/Article)
       * [NewsArticle](https://www.schema.org/NewsArticle) (with children, but none relevant to us)
       * [Report](https://www.schema.org/Report)
     * [MediaObject](https://www.schema.org/MediaObject)
-      * [ImageObject](https://www.schema.org/ImageObject) (??)
+      * [ImageObject](https://www.schema.org/ImageObject) (for logos, headshots etc?)
       * [VideoObject](https://www.schema.org/VideoObject) (there's also Clip which might be useful for short videos eg of goals??)
   * [Event](https://www.schema.org/Event)
     * [EventSeries](https://www.schema.org/EventSeries)

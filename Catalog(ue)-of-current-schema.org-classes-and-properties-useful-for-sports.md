@@ -43,7 +43,7 @@ Generic parent classes are included where they are needed to show the hierarchy 
       * [EventSeries](https://www.schema.org/EventSeries) (also child of Event)
   * [Organization](https://www.schema.org/Organization)
     * [LocalBusiness](https://www.schema.org/LocalBusiness)
-      * [SportsActivityLocation](https://www.schema.org/SportsActivityLocation)
+      * [SportsActivityLocation](https://www.schema.org/SportsActivityLocation) - "A sports location, such as a playing field." No new properties in addition to LocalBusiness.
         * [BowlingAlley](https://www.schema.org/BowlingAlley)
         * [ExerciseGym](https://www.schema.org/ExerciseGym)
         * [GolfCourse](https://www.schema.org/GolfCourse)

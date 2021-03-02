@@ -53,5 +53,6 @@ Generic parent classes are included where they are needed to show the hierarchy 
         * [SportsClub](https://www.schema.org/SportsClub)
         * [StadiumOrArena](https://www.schema.org/StadiumOrArena)
         * [TennisComplex](https://www.schema.org/TennisComplex)
-    * [SportsOrganization](https://www.schema.org/SportsOrganization)
-      * [SportsTeam](https://www.schema.org/SportsTeam)
+    * [Person](https://www.schema.org/Person) - many properties, some interesting ones: [affiliation](https://www.schema.org/affiliation) with value of type Organization, award (value of type Text), birthDate, birthPlace, gender (values of GenderType or text), hasOccupation (values of type Occupation), nationality (values of type Country), memberOf (values of type Organization), role, , . Note that Person has both "name" (inherited from Thing) and "givenName"/"FamilyName".
+    * [SportsOrganization](https://www.schema.org/SportsOrganization) - property "[sport](https://www.schema.org/sport)" (value of type text or URL)
+      * [SportsTeam](https://www.schema.org/SportsTeam) - properties "[athlete](https://www.schema.org/athlete)" (value of type [Person](https://www.schema.org/Person)), "coach" (value of type [Person](https://www.schema.org/Person)), "gender" (value of type [GenderType](https://www.schema.org/GenderType) or text)

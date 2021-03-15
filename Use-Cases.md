@@ -29,6 +29,7 @@ Use cases are divided among scope (event, season, all-time) and sub-divided by e
 
 ## League
 1. What are the current standings? (Includes games played, wins, losses, ties, etc.)
+1. What is the team record broken down into home and away events?
 1. Who is the scoring leader?
 1. Who are the top 20 scorers?
 1. What is the full league schedule (including fixtures and results)?

@@ -79,3 +79,14 @@ https://www.bbc.co.uk/sport/football/55242656
 https://www.bbc.co.uk/sport/football/55219529
 The incident happened just 14 minutes into the Group H tie, which was still goalless. The match will recommence on Wednesday from the 14th minute. Kick-off will be at 17:55 GMT. From a data POV, I am not sure whether the match ID is the same over both days, with different kick off times etc 
 or the initial match was defined as abandoned and a new match ID was issued for the rescheduled match. 
+
+## eSports (aka "Competitive Gaming")
+
+## Positions
+
+1. Where is player X at time Y?
+2. Where is the hockey puck at time Y?
+
+## Objects
+
+1. What horse was jockey X riding?

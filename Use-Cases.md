@@ -77,8 +77,7 @@ So I can ensure we are showing the correct information to users
 PSG v Istanbul Basaksehir Champions league match was abandoned 14 mins into the match and then rescheduled for the next day: 
 https://www.bbc.co.uk/sport/football/55242656
 https://www.bbc.co.uk/sport/football/55219529
-The incident happened just 14 minutes into the Group H tie, which was still goalless. The match will recommence on Wednesday from the 14th minute. Kick-off will be at 17:55 GMT. From a data POV, I am not sure whether the match ID is the same over both days, with different kick off times etc 
-or the initial match was defined as abandoned and a new match ID was issued for the rescheduled match. 
+The incident happened just 14 minutes into the Group H tie, which was still goalless. The match recommenced from the 14th minute the following day's kick-off at 17:55 GMT. Opta reused the same match ID (g2170557) over both days with different kick off times, the status moved from mid-event through abandoned then pre-event when rescheduled. 
 
 ## Edge Cases
 1. Disciplinary action before event started. Real world example - 2017-11-02 Vitória Guimarães v Marseille in Europa League. Evra, starting on the bench for Marseille, received red card ejection before the soccer match started.

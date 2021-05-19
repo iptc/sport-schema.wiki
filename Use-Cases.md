@@ -80,6 +80,10 @@ https://www.bbc.co.uk/sport/football/55219529
 The incident happened just 14 minutes into the Group H tie, which was still goalless. The match will recommence on Wednesday from the 14th minute. Kick-off will be at 17:55 GMT. From a data POV, I am not sure whether the match ID is the same over both days, with different kick off times etc 
 or the initial match was defined as abandoned and a new match ID was issued for the rescheduled match. 
 
+## Edge Cases
+1. Disciplinary action before event started. Real world example - 2017-11-02 Vitória Guimarães v Marseille in Europa League. Evra, starting on the bench for Marseille, received red card ejection before the soccer match started.
+1. Score recorded after the event concluded. Real world example - 2020-10-26 Brighton and Hove Albion v Manchester United, English Premier League. Bruno Fernandes scored a penalty that was awarded (by the video assistant referee) after the final whistle.
+
 ## eSports (aka "Competitive Gaming")
 
 ## Positions

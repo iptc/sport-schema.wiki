@@ -26,7 +26,7 @@
 
 * What is an athlete's all-time record (head-to-head)
 
-## Head to Head
+## eSports
 
 * TBD
 

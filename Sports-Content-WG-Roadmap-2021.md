@@ -13,10 +13,11 @@
 
 * Come up with a name
 * Define Version 1.0
-
-** Expand use cases to individual sports (Golf, Tennis...)
-* Expand use cases to "head to head" sports (Martial arts, boxing...)
-* Expand use cases to Olympic sports
+  * covers individual sports
+  * covers head-to-head sports
+  * JSON-LD samples
+    * include Olympics
+  * clear set of use cases with corresponding classes/properties
 * Document/example to show mapping to schema.org classes and properties (using sameAs relationships)
   * Show that our work is an extension to the schema.org model - adding classes and properties that don't yet exist
   * Start the conversation with schema.org to look at adding the missing classes/properties

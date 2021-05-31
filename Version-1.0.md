@@ -1,20 +1,34 @@
 # Use Cases
 
-* What is the score of the event?
+## All Types
+
 * What are the athlete's biographical details?
-* Cumulative statistics
-  * What are the athlete's season statistics (team)?
-  * Who are the statistical leaders of the league (team)?
-  * What is the team's current ranking in standings?
-  * What is an athlete's current ranking (individual)
-  * What is an athlete's all-time record (head-to-head)
 * Who are the event participants?
 * Who are all the members of a team or competition?
 * Events season schedule (with supporting metadata like location, etc.)
-* Who scored, assisted, was penalized in the event
-* What are the scores of the events of the day? (Scoreboard)
 * What is the current status of an event (pre-, mid-, post-, postponed, suspended, canceled, etc.)
-* eSports use cases not covered by the above
+* What is the score and result of the contest?
+* What are the scores of the events of the day? (Scoreboard)
+
+## Team
+
+* What are the athlete's season statistics (points, goals, etc.)?
+* Who are the statistical leaders of the league (points, goals, etc.)?
+* What is the team's current ranking in standings?
+* Who scored, assisted, was penalized in the event
+
+## Individual
+
+* Who are the statistical leaders of the league (golf moneyleaders, etc.)?
+* What is an athlete's current ranking/seeding?
+
+## Head to Head
+
+* What is an athlete's all-time record (head-to-head)
+
+## Head to Head
+
+* TBD
 
 # Genres (with web examples, preferably from youth competition)
 
@@ -23,6 +37,8 @@
 * Boxscore/Event Report
 * Standings/Table
 * Roster
+* Statistical leaders
+* Season statistics
 
 # Classes
 

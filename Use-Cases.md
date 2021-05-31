@@ -22,13 +22,13 @@ Use cases are divided among scope (event, season, all-time) and sub-divided by e
 ## Team
 1. Who plays for the team? (Includes jersey number, position, etc.)
 1. What is the team's record so far? (Games played, wins, losses, ties, clean sheets/shutouts, etc.)
+1. What is the team record broken down into home and away events?
 1. Scoring for and against in current season?
 1. How many penalty shots against and allowed?
 1. Infractions committed, broken down by type (yellow/red, fouls, TK, particular for other sports)
 
 ## League
 1. What are the current standings? (Includes games played, wins, losses, ties, etc.)
-1. What is the team record broken down into home and away events?
 1. Who is the scoring leader?
 1. Who are the top 20 scorers?
 1. What is the full league schedule (including fixtures and results)?

@@ -14,7 +14,7 @@
 * Come up with a name
 * Define Version 1.0
 
-* Expand use cases to individual sports (Golf, Tennis...)
+** Expand use cases to individual sports (Golf, Tennis...)
 * Expand use cases to "head to head" sports (Martial arts, boxing...)
 * Expand use cases to Olympic sports
 * Document/example to show mapping to schema.org classes and properties (using sameAs relationships)

@@ -30,7 +30,7 @@
 
 * TBD
 
-# Genres (with web examples, preferably from youth competition)
+# Genres (prefer examples from youth competition?)
 
 * Schedule
   * Soccer: https://www.premierleague.com/results

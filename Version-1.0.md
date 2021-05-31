@@ -33,6 +33,7 @@
 # Genres (with web examples, preferably from youth competition)
 
 * Schedule
+  * Soccer: https://www.premierleague.com/results
 * Scoreboard
 * Boxscore/Event Report
 * Standings/Table

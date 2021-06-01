@@ -1,6 +1,6 @@
 # Use Cases
 
-## All Types
+## All Sport Types
 
 * What are the athlete's biographical details?
 * Who are the event participants?

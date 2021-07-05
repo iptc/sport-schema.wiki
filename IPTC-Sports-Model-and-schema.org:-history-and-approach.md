@@ -45,3 +45,21 @@ Changes proposed:
 Schema.org 1.92 https://schema.org/docs/releases.html#v1.92 in December 2014 had the following changes:
 * Thing > Organization > **https://schema.org/SportsOrganization** > SportsTeam - "representing sports organizations, including sports teams, governing bodies, and sports associations."
 * "Added a sport property to indicate the associated sport(s) for a SportsOrganization; also added coach and athlete properties. Added numberedPosition property to OrganizationRole. Added homeTeam and awayTeam properties to SportsEvent, alongside a super-property of those, competitor."
+
+## Questions for Dan Brickley and the schema.org team
+
+If we propose our current ontology to schema.org, some questions that we have:
+
+### Handling of controlled vocabularies
+
+We have a prefix for each of our vocabularies - eg "spsocstat" for https://cv.iptc.org/newscodes/spsocstat - and we use the items in those CVs as properties on our objects such as
+
+    <Team> <https://cv.iptc.org/newscodes/spsocstat/goals-total> "3"
+    <Team> <https://cv.iptc.org/newscodes/spsocstat/shots-total> "6"
+
+This gives us a lot of flexibility in terms of sport-specific stats, and it allows us to convert easily between SportsML and Sports RDF, but there are a couple of downsides:
+* They slightly break the RDF convention of camelCase for property names - the IDs for all SportsML are all "kebab case" eg "line-formation-position"
+* Because there are so many stats properties and because they are maintained separately, we don't want to include them in the ontology which makes them a bit hard for users to use. We have to make the documentation clear. Or is there another way of saying "this class can have properties from this external vocabulary"?
+
+
+

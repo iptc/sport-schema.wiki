@@ -40,13 +40,14 @@ Use cases are divided among scope (event, season, all-time) and sub-divided by e
 
 ## Player
 1. Was this player in the starting line up?
+1. Which players scored goals and when? (requires Actions)
 1. How many minutes did this player play?
 1. Did this player score a goal?
 1. What type of goal? (Penalty, freekick, power-play, three-pointer, field goal, etc.)
 1. What method of goal? (Header, left foot, rush, pass, etc.)
 1. Did the player assist a goal?
 1. Was the player substituted? - Y/N and time they went off (NB: this is same as "1. Who were the subs for each team in this match?" Right?
-1. Was this penalized and what for? (Includes penalty level: straight red, major, minor, etc. Includes time)
+1. Was this player penalized and what for? (Includes penalty level: straight red, major, minor, etc. Includes time)
 
 ## Team
 1. What is the starting lineup? (including position slated)

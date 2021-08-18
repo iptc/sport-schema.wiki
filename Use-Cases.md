@@ -60,7 +60,7 @@ Use cases are divided among scope (event, season, all-time) and sub-divided by e
 1. What are the current scores? (Scoreboard)
 1. What is the current status of an event (pre-, mid-, post-, postponed, suspended, canceled, etc.)
 1. What was the result the last time these two teams met? Across all competitions this season 
-1. Where is this match being played?
+1. Where are today's matches being played?
 1. What time does game begin?
 1. Who are the referees?
 1. What was the attendance for this match?

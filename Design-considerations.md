@@ -108,3 +108,10 @@ This should really read sending updated or modified stats package payloads. The 
 
 This is not about updating RDF (or XML, or JSON) in some target data store (by some consumer) but about how we model the ability for the Stats payload to be resent with modified data (in the case of a correction) or an updated stat being sent over the wire (eg distance covered by a player in a football match).
 
+## Memberships - how to relate Teams to Players over time
+
+Dedicate 30 Nov Sports WG meeting to this subject. Collect examples.
+
+Different ways that people can be members of teams/squads at the same time, over time etc.
+
+[Player memberships]

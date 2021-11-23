@@ -9,10 +9,12 @@ Use cases are divided among scope (event, season, all-time) and sub-divided by e
 ## Player
 1. Career stats (Goals, assists, etc.)
 1. Biographical details (Height, weight, nationality, place and date of birth, etc.)
+1. Which teams did this player play for during their career?
 
 ## Team
 1. Overall record
 1. Championships/Competitions won
+1. Which players were on this team at this particular time (including "right now")?
 
 # Season Questions 
 

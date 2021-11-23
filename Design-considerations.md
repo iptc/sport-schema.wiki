@@ -114,4 +114,4 @@ Dedicate 30 Nov Sports WG meeting to this subject. Collect examples.
 
 Different ways that people can be members of teams/squads at the same time, over time etc.
 
-[Player memberships]
+[Player memberships - design considerations](https://github.com/iptc/sport-model/wiki/Player-memberships---design-considerations)

@@ -9,8 +9,8 @@ https://medium.com/garden-of-eden/squad-registration-rules-in-english-and-europe
 
 `...at the beginning of 2018/19 season, on an 18-player team sheet in every league or playoff match, a team in the Championship, League One, or League Two has to nominate`
 
-    `Minimum of 7 homegrown players [3], and`
-    `Minimum of 1 club-developed player OR name up to 6 substitutes (rather than 7) in the game`
+    Minimum of 7 homegrown players [3], and
+    Minimum of 1 club-developed player OR name up to 6 substitutes (rather than 7) in the game`
 
 
 

@@ -2,7 +2,9 @@ Examples of different types of player/team relationships from different sports.
 
 Please add your examples here!
 
-https://www.w3.org/TR/vocab-org/
+Organisation model: https://www.w3.org/TR/vocab-org/
+
+To do. Pull out pertinent bits.
 
 Squad registeration rules football (for examples):
 https://medium.com/garden-of-eden/squad-registration-rules-in-english-and-european-football-c0225014a279

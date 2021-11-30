@@ -14,7 +14,10 @@ https://medium.com/garden-of-eden/squad-registration-rules-in-english-and-europe
     Minimum of 7 homegrown players [3], and
     Minimum of 1 club-developed player OR name up to 6 substitutes (rather than 7) in the game
 
+Example of person to squad (or do we call it roster relationships)
 https://www.premierleague.com/players/4112/Eric-Dier/overview
+
+What types of memberships do we need? The person to team from when they sign until they leave. Person to roster (competition specific)? Person to team sheet?
 
 
 

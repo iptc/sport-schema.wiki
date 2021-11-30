@@ -15,6 +15,7 @@ Use cases are divided among scope (event, season, all-time) and sub-divided by e
 1. Overall record
 1. Championships/Competitions won
 1. Which players were on this team at this particular time (including "right now")?
+1. Handling teams that move cities and change names - e.g. New Orleans Jazz became Utah Jazz - all players were the same, it was the same legals entity, but the name and home stadium changed
 
 # Season Questions 
 

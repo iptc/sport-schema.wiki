@@ -68,6 +68,10 @@ Use cases are divided among scope (event, season, all-time) and sub-divided by e
 1. Who are the referees?
 1. What was the attendance for this match?
 
+## Other
+1. Show linking from event action to description, article, photo and video.
+
+
 ## Corrections
 1. How does the model cope, if the data supplier makes a mistake and sends through a correction several minutes after the original data was published? +
 This happens frequently - either a goalscorer was named incorrectly in football or the wrong person was named as a substitute etc

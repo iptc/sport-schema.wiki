@@ -1,1 +1,0 @@
-* We are deliberately not covering name changes right now. We might add it in the future if there is sufficient need/interest. See discussion in #32

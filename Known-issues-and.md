@@ -1,0 +1,4 @@
+Here we describe things that we have explicitly put out of scope or left for future versions of the spec.
+
+* We are deliberately not covering name changes (e.g. people, teams, venues that change names during their career/lifetime) right now. We might add it in the future if there is sufficient need/interest. See discussion in #32.
+* We won't represent tournament structures and pyramids such as https://en.wikipedia.org/wiki/Template:English_rugby_union_league_pyramid . We can represent each season as a Competition and have one ParentCompetition (in this case it would be UK Rugby Union). Currently we don't need to relate the Competitions to each other any more than that, but maybe in the future we might want to add some information on where you can be promoted or relegated from a given competition.

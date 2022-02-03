@@ -26,4 +26,4 @@ The main concepts in the model and their definitions.
 |=======================
 
 
-
+See: https://odf.olympictech.org/2020-Tokyo/codes/HTML/og_cc/Discipline.htm[ODF Common Codes]

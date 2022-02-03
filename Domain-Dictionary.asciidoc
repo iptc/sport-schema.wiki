@@ -16,12 +16,12 @@ The main concepts in the model and their definitions.
 
 .Mapping to IOC's Olympic Data Feed (ODF)
 |=======================
-|IPTC      |IOC      |Example
-|ParentCompetition    |Organization    |IOC
-|???    |Competition    |Tokyo 2020
-|Competition    |Event    |Men's 800M
-|CompetitionPhase    |Phase    |Men's 800M Semi-Final
-|Event  |Event Unit       |Men's 800M Semi-Final Heat 1
+|IPTC      |IOC      |Example      |Note
+|ParentCompetition    |Organization    |IOC      |
+|???    |Competition    |Tokyo 2020      |
+|Competition    |Event    |Men's 800M      |Results in award (medal) at end
+|CompetitionPhase    |Phase    |Men's 800M Semi-Final      |
+|Event  |Event Unit       |Men's 800M Semi-Final Heat 1      |
 |=======================
 
 

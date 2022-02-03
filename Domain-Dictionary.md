@@ -1,6 +1,6 @@
 # IPTC Sport Model Domain Dictionary
 
-Defining terms that we need to use in our modelling. We need to be consistent, particularly about ambiguous words like "event", "performance" and "location".
+The main concepts in the model and their definitions.
 
 * **Event** - a meeting of players/teams, also known as a match
 * **Action** - something that happens within an event, eg. a pass, goal, substitution, infraction, etc.

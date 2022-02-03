@@ -19,7 +19,7 @@ The main concepts in the model and their definitions.
 |=======================
 |IPTC      |IOC      |Example      |Note
 |ParentCompetition    |Organization    |IOC      |
-|???    |Competition    |Tokyo 2020      |New term needed?
+|???    |Competition    |Tokyo 2020      |New term needed? Think of overall medal standings and NOC "Participation"
 |Competition    |Event    |Men's 800M      |Results in award (medal) at end
 |CompetitionPhase    |Phase    |Men's 800M Semi-Final      |
 |Event  |Event Unit       |Men's 800M Semi-Final Heat 1      |

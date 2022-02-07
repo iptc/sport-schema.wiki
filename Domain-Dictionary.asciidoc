@@ -17,13 +17,14 @@ The main concepts in the model and their definitions.
 .Mapping to IOC's Olympic Data Feed (ODF)
 [options="header,footer"]
 |=======================
-|IPTC      |IOC      |Example      |Note
-|ParentCompetition    |Organization    |IOC      |
-|???    |Competition    |Tokyo 2020      |New term needed? Think of overall medal standings and NOC "Participation"
-|Competition    |Event    |Men's 800M      |Results in award (medal) at end
-|CompetitionPhase    |Phase    |Men's 800M Semi-Final      |
-|Event  |Event Unit       |Men's 800M Semi-Final Heat 1      |
+|IPTC      |IOC      |OpenAthletics      |Example      |Note
+|ParentCompetition    |Organization    |CompetitionSeries        |IOC      |
+|???    |Competition    |Competition        |Tokyo 2020      |New term needed? Think of overall medal standings and NOC "Participation"
+|Competition    |Event    |Competition        |Men's 800M      |Results in award (medal) at end
+|CompetitionPhase    |Phase    |Round        |Men's 800M Semi-Final      |
+|Event  |Event Unit       |UnitCompetition        |Men's 800M Semi-Final Heat 1      |
 |=======================
 
 
 See: https://odf.olympictech.org/2020-Tokyo/codes/HTML/og_cc/Discipline.htm[ODF Common Codes]
+See: https://w3c.github.io/opentrack-cg/spec/model/#competition-series[OpenAthletics Competition Model]

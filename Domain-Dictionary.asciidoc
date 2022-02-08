@@ -18,8 +18,9 @@ The main concepts in the model and their definitions.
 [options="header,footer"]
 |=======================
 |IPTC      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example      |Note
-|GoverningBody    |Organization    |CompetitionSeries        |      |IOC      |UEFA(?)      |
-|ParentCompetition    |Competition    |Competition        |      |Tokyo 2020      |EPL      |New term needed? Think of overall medal standings and NOC "Participation"
+|GoverningBody    |Organization    |        |      |IOC      |UEFA(?)      |
+|???    |    |CompetitionSeries        |      |Winter Olympics      |N/A      |
+|ParentCompetition(?)    |Competition    |Competition        |      |Tokyo 2020      |EPL      |New term needed? Think of overall medal standings and NOC "Participation"
 |Competition    |Event    |Competition        |      |Men's 800M      |EPL 2021-22      |Results in award (medal) at end
 |CompetitionPhase    |Phase    |Round        |      |Men's 800M Semi-Final      |Week 1      |
 |Event  |Event Unit       |UnitCompetition        |      |Men's 800M Semi-Final Heat 1     |ManU vs Chelsea Dec. 4       |

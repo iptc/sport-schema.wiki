@@ -18,8 +18,8 @@ The main concepts in the model and their definitions.
 [options="header,footer"]
 |=======================
 |IPTC      |IOC      |OpenAthletics      |BBC      |Example      |Note
-|ParentCompetition    |Organization    |CompetitionSeries        |      |IOC      |
-|Competition    |Competition    |Competition        |      |Tokyo 2020      |New term needed? Think of overall medal standings and NOC "Participation"
+|GoverningBody    |Organization    |CompetitionSeries        |      |IOC      |
+|ParentCompetition    |Competition    |Competition        |      |Tokyo 2020      |New term needed? Think of overall medal standings and NOC "Participation"
 |Competition    |Event    |Competition        |      |Men's 800M      |Results in award (medal) at end
 |CompetitionPhase    |Phase    |Round        |      |Men's 800M Semi-Final      |
 |Event  |Event Unit       |UnitCompetition        |      |Men's 800M Semi-Final Heat 1      |

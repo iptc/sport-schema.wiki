@@ -3,7 +3,7 @@
 The main concepts in the model and their definitions.
 
 * **ParentCompetition** - an organization or governing body organizing competitions 
-* **Competition** - a season or tournament eg. English Premier League 2021-2022, or NFL 2021 
+* **Competition** - "a series of events leading to a final outcome". A season or tournament eg. English Premier League 2021-2022, or NFL 2021 
 * **CompetitionPhase** - a stage or round in a competition eg. World Cup Semi-Finals, NHL post-season 
 * **Event** - a meeting of competitors generating results
 * **Action** - something that happens within an event, eg. a pass, goal, substitution, infraction, etc.

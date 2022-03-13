@@ -12,9 +12,8 @@ The main concepts in the model and their definitions.
 * **Team** - need to distinguish between overall squad, lineup for a given event, actual team at the game
 
 # Model Comparisons
-## Competition Structure
 
-.Mapping to IOC's Olympic Data Feed (ODF)
+.Competition Structure
 [options="header,footer"]
 |=======================
 |IPTC      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example      |Note
@@ -32,16 +31,9 @@ See: https://odf.olympictech.org/2020-Tokyo/codes/HTML/og_cc/Discipline.htm[ODF 
 See: https://w3c.github.io/opentrack-cg/spec/model/#competition-series[OpenAthletics Competition Model]
 
 
-## Competition Structure
-
-.Mapping to IOC's Olympic Data Feed (ODF)
+.Team Membership
 [options="header,footer"]
 |=======================
 |IPTC      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example      |Note
-|GoverningBody    |Organization    |SportsGoverningBody        | GoverningBody        |IOC      |UEFA(?)      |
-|ParentCompetition(?)    |    |CompetitionSeries        |RecurringCompetition      |Summer Olympics      |N/A      |
-|???    |Competition    |Competition        |DivisionalCompetition      |Tokyo 2020      |EPL      |New term needed? Think of overall medal standings and NOC "Participation"
-|Competition    |Event    |Competition        |MultiStageCompetition       |Men's 800M      |EPL 2021-22      |Results in award (medal) at end
-|CompetitionPhase    |Phase    |Round        |Round      |Men's 800M Semi-Final      |Week 1      |
-|Event  |Event Unit       |UnitCompetition        |UnitCompetition      |Men's 800M Semi-Final Heat 1     |ManU vs Chelsea Dec. 4       |
+|Team    |Team    |        |         |Peru Men's Hockey      |Chelsea      |
 |=======================

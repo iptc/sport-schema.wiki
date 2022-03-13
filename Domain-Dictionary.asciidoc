@@ -26,14 +26,15 @@ The main concepts in the model and their definitions.
 |=======================
 
 
-See: https://odf.olympictech.org/2020-Tokyo/codes/HTML/og_cc/Discipline.htm[ODF Common Codes]
-
-See: https://w3c.github.io/opentrack-cg/spec/model/#competition-series[OpenAthletics Competition Model]
-
-
 .Team Membership
 [options="header,footer"]
 |=======================
 |IPTC      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example      |Note
 |Team    |Team    |        |         |Peru Men's Hockey      |Chelsea      |
 |=======================
+
+
+See: https://odf.olympictech.org/2020-Tokyo/codes/HTML/og_cc/Discipline.htm[ODF Common Codes]
+
+See: https://w3c.github.io/opentrack-cg/spec/model/#competition-series[OpenAthletics Competition Model]
+

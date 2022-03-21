@@ -30,8 +30,7 @@ The main concepts in the model and their definitions.
 [options="header,footer"]
 |=======================
 |IPTC      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example      |Note
-|GoverningBody    |Organization    |        |GoverningBody         |Great Britain      |UEFA(?)      |IOC Organization is the NOC
-|GoverningBody    |Organization    |        |GoverningBody         |Badminton World Federation      |UEFA(?)      |IOC Organization is the Federation also
+|GoverningBody    |Organization    |GoverningBody, Federation, Organization        |GoverningBody         |Canadian Olympic Committee, Badminton World Federation     |UEFA      |IOC Organization is NOC and/or International Federation
 |Team    |Team    |Team    |CompetitiveSportingOrganisation          |Peru Men's Hockey      |Chelsea      |BBC includes NOC
 |Athlete    |Athlete    |Athlete    |Person          |Eileen Gu      |Mohamed Salah      |
 |=======================

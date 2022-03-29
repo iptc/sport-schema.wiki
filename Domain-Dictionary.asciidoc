@@ -47,6 +47,8 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 ## Use Cases
 
 What countries are winning in the Olympics medal standings?
+
 What country is winning the Davis Cup?
 
+image::https://github.com/iptc/sport-model/blob/silver-brendan-ontology/docs/diagrams/team-membership.png[Team Membership Diagram]
 

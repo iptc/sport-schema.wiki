@@ -46,7 +46,7 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 [options="header,footer"]
 |=======================
 |Competition      |Type      |Relationship      |Parent
-|Athlete    |Athlete    |Athlete    |Person
+|EPL 2022    |Recurring    |InstanceOf    |EPL
 |=======================
 
 

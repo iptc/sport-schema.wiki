@@ -42,6 +42,8 @@ See: https://w3c.github.io/opentrack-cg/spec/model/#competition-series[OpenAthle
 
 See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 
+# Competition Types and Relationships
+
 .Relationships and competition types
 [options="header,footer"]
 |=======================

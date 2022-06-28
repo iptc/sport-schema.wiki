@@ -44,16 +44,26 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 
 # Competition Types and Relationships
 
-.Relationships and competition types
+.English Premier League
 [options="header,footer"]
 |=======================
 |Competition      |Type      |Relationship      |Parent
 |EPL 2022    |Recurring    |InstanceOf    |EPL
 |=======================
+.Olympics
+[options="header,footer"]
+|=======================
+|Competition      |Type      |Relationship      |Parent
 |Men's 800m    |Tournament    |HasParentComp    |2020 Summer Olympics
 |2020 Summer Olympics    |Season    |InstanceOf    |Summer Olympics
 |Summer Olympics    |Recurring    |HasGoverningBody    |IOC
+|=======================
+.Giro d'Italia
+[options="header,footer"]
+|=======================
+|Competition      |Type      |Relationship      |Parent
 |Giro d'Italia 2019    |Season    |InstanceOf    |Giro d'Italia
+|Giro d'Italia 2019    |Season    |HasParentComp    |UCI World Tour 2019
 |Giro d'Italia    |Recurring    |HasParentComp    |UCI World Tour
 |UCI World Tour 2019    |Season    |InstanceOf    |UCI World Tour
 |UCI World Tour    |Recurring    |HasGoverningBody    |Union Cycliste Internationale

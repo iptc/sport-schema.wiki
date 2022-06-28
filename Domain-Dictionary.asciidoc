@@ -47,6 +47,10 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 |=======================
 |Competition      |Type      |Relationship      |Parent
 |EPL 2022    |Recurring    |InstanceOf    |EPL
+|Giro d'Italia 2019    |Season    |InstanceOf    |Giro d'Italia
+|Giro d'Italia    |Recurring    |HasParentComp    |UCI World Tour
+|UCI World Tour 2019    |Season    |InstanceOf    |UCI World Tour
+|UCI World Tour    |Recurring    |HasGoverningBody    |Union Cycliste Internationale
 |=======================
 
 

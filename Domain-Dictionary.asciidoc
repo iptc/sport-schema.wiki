@@ -42,6 +42,16 @@ See: https://w3c.github.io/opentrack-cg/spec/model/#competition-series[OpenAthle
 
 See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 
+.Relationships and competition types
+[options="header,footer"]
+|=======================
+|IPTC      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example      |Note
+|GoverningBody    |Organization    |GoverningBody, Federation, Organization        |GoverningBody         |Canadian Olympic Committee, Badminton World Federation     |UEFA      |IOC Organization is NOC and/or International Federation
+|Team    |Team    |Team    |CompetitiveSportingOrganisation          |Peru Men's Hockey      |Chelsea      |BBC includes NOC
+|Athlete    |Athlete    |Athlete    |Person          |Eileen Gu      |Mohamed Salah      |
+|=======================
+
+
 # Team Membership
 
 ## Use Cases

@@ -48,13 +48,13 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 [options="header,footer"]
 |=======================
 |Competition      |Type      |Relationship      |Parent
-|EPL 2022    |Recurring    |InstanceOf    |EPL
+|EPL 2022    |Season    |InstanceOf    |EPL
 |=======================
 .Olympics
 [options="header,footer"]
 |=======================
 |Competition      |Type      |Relationship      |Parent
-|Men's 800m    |Tournament    |HasParentComp    |2020 Summer Olympics
+|2020 Men's 800m    |Tournament    |HasParentComp    |2020 Summer Olympics
 |2020 Summer Olympics    |Season    |InstanceOf    |Summer Olympics
 |Summer Olympics    |Recurring    |HasGoverningBody    |IOC
 |=======================

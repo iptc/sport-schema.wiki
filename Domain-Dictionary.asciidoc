@@ -32,8 +32,8 @@ The main concepts in the model and their definitions.
 |GoverningBody    |Organization    |SportsGoverningBody        | GoverningBody        |IOC
 |Competition    |    |CompetitionSeries        |RecurringCompetition      |Summer Olympics
 |Competition    |Competition    |Competition        |DivisionalCompetition      |Tokyo 2020
-|Competition  |Event Unit       |UnitCompetition        |MultiStageCompetition      |Men's Sprint
-|CompetitionPhase  |Event Unit       |UnitCompetition        |KnockoutCompetition      |Men's Sprint Semi-Finals
+|Competition  |Event       |Competition        |MultiStageCompetition      |Men's Sprint
+|CompetitionPhase  |Phase       |Round        |KnockoutCompetition      |Men's Sprint Semi-Finals
 |CompetitionPhase  |Event Unit       |UnitCompetition        |Round      |Men's Sprint Semi-Finals Heat 1
 |Event  |Event Unit       |UnitCompetition        |UnitCompetition      |Men's Sprint Semi-Finals Heat 1, Race 1
 |=======================

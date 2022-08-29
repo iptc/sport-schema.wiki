@@ -13,17 +13,31 @@ The main concepts in the model and their definitions.
 
 # Model Comparisons
 
-.Competition Structure
+.Competition Structure General
 [options="header,footer"]
 |=======================
 |IPTC      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example      |Note
 |GoverningBody    |Organization    |SportsGoverningBody        | GoverningBody        |IOC      |UEFA(?)      |
-|ParentCompetition(?)    |    |CompetitionSeries        |RecurringCompetition      |Summer Olympics      |N/A      |
-|???    |Competition    |Competition        |DivisionalCompetition      |Tokyo 2020      |EPL      |New term needed? Think of overall medal standings and NOC "Participation"
+|Competition    |    |CompetitionSeries        |RecurringCompetition      |Summer Olympics      |N/A      |
+|Competition    |Competition    |Competition        |DivisionalCompetition      |Tokyo 2020      |EPL      |New term needed? Think of overall medal standings and NOC "Participation"
 |Competition    |Event    |Competition        |MultiStageCompetition       |Men's 800M      |EPL 2021-22      |Results in award (medal) at end
 |CompetitionPhase    |Phase    |Round        |Round      |Men's 800M Semi-Final      |Week 1      |
 |Event  |Event Unit       |UnitCompetition        |UnitCompetition      |Men's 800M Semi-Final Heat 1     |ManU vs Chelsea Dec. 4       |
 |=======================
+
+.Competition Structure Olympic Men's Track Cycling (Sprint)
+[options="header,footer"]
+|=======================
+|IPTC      |IOC      |OpenAthletics      |BBC      |Event/Phase/Comp
+|GoverningBody    |Organization    |SportsGoverningBody        | GoverningBody        |IOC
+|Competition    |    |CompetitionSeries        |RecurringCompetition      |Summer Olympics
+|Competition    |Competition    |Competition        |DivisionalCompetition      |Tokyo 2020
+|Competition  |Event Unit       |UnitCompetition        |MultiStageCompetition      |Men's Sprint
+|CompetitionPhase  |Event Unit       |UnitCompetition        |KnockoutCompetition      |Men's Sprint Semi-Finals
+|CompetitionPhase  |Event Unit       |UnitCompetition        |Round      |Men's Sprint Semi-Finals Heat 1
+|Event  |Event Unit       |UnitCompetition        |UnitCompetition      |Men's Sprint Semi-Finals Heat 1, Race 1
+|=======================
+
 
 
 .Competitors and Membership

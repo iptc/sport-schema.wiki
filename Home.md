@@ -15,6 +15,7 @@ Please add your name and/or fix your details here.
 * Nathan Matten - XML Team
 * Jim Howard - product consultant
 * Paul Wilton - data architect at Data Language
+* Drew Wanczowski - Principal Solutions Engineer at MarkLogic
 * Brendan Quinn - Managing Director at IPTC
 
 ## Background and motivation

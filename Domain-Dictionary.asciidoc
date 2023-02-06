@@ -84,7 +84,7 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 |=======================
 
 
-# Top to Bottom Structures (Action to Governing Body)
+# Bottom to Top Structures (Action to Governing Body)
 
 .Giro d'Italia
 [options="header,footer"]

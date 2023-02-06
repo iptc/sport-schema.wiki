@@ -84,6 +84,43 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 |=======================
 
 
+# Top to Bottom Structures (Action to Governing Body)
+
+.Giro d'Italia
+[options="header,footer"]
+|=======================
+|Competition      |Type      |Relationship      |Parent
+|Frascati - Terracina - 140km    |Segment    |HasEvent    |Giro d'Italia 2019
+|Giro d'Italia 2019    |Event    |HasComp    |Giro d'Italia
+|Giro d'Italia    |Recurring    |HasParentComp    |UCI World Tour
+|UCI World Tour 2019    |Season    |InstanceOf    |UCI World Tour
+|UCI World Tour    |Recurring    |HasGoverningBody    |Union Cycliste Internationale
+|=======================
+
+.PGA US Open
+[options="header,footer"]
+|=======================
+|Competition      |Type      |Relationship      |Parent
+|Athlete's 2nd Shot, 26th Hole    |Action    |hasSegment or hasAction    |Player's 26th Hole
+|Athlete's 26th Hole    |Segment or Action    |hasSegment    |Round 1
+|Round 1    |Segment    |hasEvent    |US Open
+|US Open    |Event    |hasComp    |PGA Tour 2022
+|PGA Tour 2022    |Season    |instanceOf    |PGA Tour
+|PGA Tour    |Recurring    |hasGoverningBody    |PGA
+|=======================
+
+.Baseball
+[options="header,footer"]
+|=======================
+|Competition      |Type      |Relationship      |Parent
+|Athlete's 2nd Pitch, 20th At-bat    |Action    |hasAction    |20th At-bat
+|20th At-bat    |Action    |hasSegment    |Round 1
+|4th Inning    |Segment    |hasEvent    |TORBAL2023042301
+|TORBAL2023042301    |Event    |hasComp    |MLB 2023
+|MLB 2023    |Season    |hasGoverningBody    |MLB
+|=======================
+
+
 # Team Membership
 
 ## Use Cases

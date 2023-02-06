@@ -114,7 +114,7 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 |=======================
 |Competition      |Type      |Relationship      |Parent
 |Athlete's 2nd Pitch, 20th At-bat    |Action    |hasAction    |20th At-bat
-|20th At-bat    |Action    |hasSegment    |Round 1
+|20th At-bat    |Action    |hasSegment    |4th Inning
 |4th Inning    |Segment    |hasEvent    |TORBAL2023042301
 |TORBAL2023042301    |Event    |hasComp    |MLB 2023
 |MLB 2023    |Season    |hasGoverningBody    |MLB

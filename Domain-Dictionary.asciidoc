@@ -90,9 +90,9 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 [options="header,footer"]
 |=======================
 |Competition      |Type      |Relationship      |Parent
-|Frascati - Terracina - 140km    |Segment    |HasEvent    |Giro d'Italia 2019
-|Giro d'Italia 2019    |Event    |HasComp    |Giro d'Italia
-|Giro d'Italia    |Recurring    |HasParentComp    |UCI World Tour
+|Frascati - Terracina - 140km    |ParticipationSplit    |HasEvent    |Giro d'Italia 2019
+|Giro d'Italia 2019    |Event    |HasComp    |UCI World Tour 2019
+|Giro d'Italia    |*RecurringEvent(?)*    |HasParentComp    |UCI World Tour (*** Do we need recurring type property for Event? Does BBC have that? ***)
 |UCI World Tour 2019    |Season    |InstanceOf    |UCI World Tour
 |UCI World Tour    |Recurring    |HasGoverningBody    |Union Cycliste Internationale
 |=======================
@@ -101,10 +101,24 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 [options="header,footer"]
 |=======================
 |Competition      |Type      |Relationship      |Parent
-|Athlete's 2nd Shot, 26th Hole    |Action    |hasSegment or hasAction    |Player's 26th Hole
-|Athlete's 26th Hole    |Segment or Action    |hasSegment    |Round 1
-|Round 1    |Segment    |hasEvent    |US Open
-|US Open    |Event    |hasComp    |PGA Tour 2022
+|Athlete's 2nd Shot, 26th Hole    |Action    |Event    |US Open 2022
+|Athlete's 26th Hole    |ParticipationSplit    |hasParticipation    |Athlete's Participation in US Open
+|Round 1    |ParticipationSplit    |hasParticipation    |Athlete's Participation in US Open
+|US Open 2022   |Event    |hasComp    |PGA Tour 2022
+|PGA Tour 2022    |Season    |instanceOf    |PGA Tour
+|PGA Tour    |Recurring    |hasGoverningBody    |PGA
+|=======================
+
+.PGA Ryder Cup
+[options="header,footer"]
+|=======================
+|Competition      |Type      |Relationship      |Parent
+|Athlete's 2nd Shot, 26th Hole    |Action    |Event    |Ryder Cup 2018, 26th Hole
+|Team's 26th Hole    |Participation    |Event    |Ryder Cup 2018, 26th Hole
+|Ryder Cup 2018, 26th Hole    |Event    |hasCompetition    |Ryder Cup 2018
+|Ryder Cup 2018, Day 1, Four Balls    |CompetitionPhase    |hasCompetitionPhase    |Ryder Cup 2018, Day 1
+|Ryder Cup 2018, Day 1    |CompetitionPhase    |hasCompetition    |Ryder Cup 2018
+|Ryder Cup 2018    |Competition    |hasComp    |PGA Tour 2022
 |PGA Tour 2022    |Season    |instanceOf    |PGA Tour
 |PGA Tour    |Recurring    |hasGoverningBody    |PGA
 |=======================

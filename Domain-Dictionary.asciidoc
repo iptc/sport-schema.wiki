@@ -89,7 +89,7 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 .Giro d'Italia
 [options="header,footer"]
 |=======================
-|Competition      |Type      |Relationship      |Parent
+|Instance      |Type      |Relationship      |Parent
 |Frascati - Terracina - 140km    |ParticipationSplit    |HasEvent    |Giro d'Italia 2019
 |Giro d'Italia 2019    |Event    |HasComp    |UCI World Tour 2019
 |Giro d'Italia    |*RecurringEvent(?)*    |HasParentComp    |UCI World Tour (*** Do we need recurring type property for Event? Does BBC have that? ***)
@@ -100,7 +100,7 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 .PGA US Open
 [options="header,footer"]
 |=======================
-|Competition      |Type      |Relationship      |Parent
+|Instance      |Type      |Relationship      |Parent
 |Athlete's 2nd Shot, 26th Hole    |Action    |Event    |US Open 2022
 |Athlete's 26th Hole    |ParticipationSplit    |hasParticipation    |Athlete's Participation in US Open
 |Round 1    |ParticipationSplit    |hasParticipation    |Athlete's Participation in US Open
@@ -112,7 +112,7 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 .PGA Ryder Cup
 [options="header,footer"]
 |=======================
-|Competition      |Type      |Relationship      |Parent
+|Instance      |Type      |Relationship      |Parent
 |Athlete's 2nd Shot, 26th Hole    |Action    |Event    |Ryder Cup 2018, 26th Hole
 |Team's 26th Hole    |Participation    |Event    |Ryder Cup 2018, 26th Hole
 |Ryder Cup 2018, 26th Hole    |Event    |hasCompetition    |Ryder Cup 2018
@@ -126,12 +126,23 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 .Baseball
 [options="header,footer"]
 |=======================
-|Competition      |Type      |Relationship      |Parent
+|Instance      |Type      |Relationship      |Parent
 |Athlete's 2nd Pitch, 20th At-bat    |Action    |hasAction    |20th At-bat
-|20th At-bat    |Action    |hasSegment    |4th Inning
-|4th Inning    |Segment    |hasEvent    |TORBAL2023042301
+|20th At-bat    |Action    |Event    |TORBAL2023042301
+|Team's 4th Inning    |ParticipationSplit    |hasParticipation    |Team's Participation in TORBAL2023042301
 |TORBAL2023042301    |Event    |hasComp    |MLB 2023
 |MLB 2023    |Season    |hasGoverningBody    |MLB
+|=======================
+
+.Tennis
+[options="header,footer"]
+|=======================
+|Instance      |Type      |Relationship      |Parent
+|Strike    |   |   |
+|Game    |   |   |
+|Set    |    |   |
+|Match    |Event    |hasComp    |Australian Open
+|Australian Open   |Competition    |hasGoverningBody    |ATP
 |=======================
 
 

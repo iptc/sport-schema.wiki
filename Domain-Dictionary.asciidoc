@@ -139,11 +139,13 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 [options="header,footer"]
 |=======================
 |Instance      |Type      |Relationship      |Parent
-|Strike    |   |   |
-|Game    |   |   |
-|Set    |    |   |
-|Match    |Event    |hasComp    |Australian Open
-|Australian Open   |Competition    |hasGoverningBody    |ATP
+|Shot    |Action   |   |
+|Game    |Event or ParticipationSplit   |   |
+|Set    |Event or ParticipationSplit    |   |
+|Men's Final (Djokovic vs Tsitsipas)  |Event    |hasComp    |Australian Open 2023 Men's Singles
+|Australian Open 2023 Men's Singles    |Competition    |parentComp    |Australian Open 2023
+|Australian Open 2023  |Competition    |parentComp    |Australian Open
+|Australian Open  |Competition    |hasGoverningBody    |ATP
 |=======================
 
 

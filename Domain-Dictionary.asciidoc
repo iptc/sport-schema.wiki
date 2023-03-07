@@ -105,6 +105,7 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 |Athlete's 26th Hole    |ParticipationSplit    |hasParticipation    |Athlete's Participation in US Open
 |Round 1    |ParticipationSplit    |hasParticipation    |Athlete's Participation in US Open
 |US Open 2022   |Event    |hasComp    |PGA Tour 2022
+|US Open Qualifiers 2022   |Event?    |hasComp    |PGA Tour 2022
 |PGA Tour 2022    |Competition    |instanceOf    |PGA Tour
 |PGA Tour    |Recurring    |hasGoverningBody    |PGA
 |=======================

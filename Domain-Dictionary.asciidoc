@@ -68,18 +68,18 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 [options="header,footer"]
 |=======================
 |Competition      |Type      |Relationship      |Parent
-|2020 Men's 800m    |Tournament    |HasParentComp    |2020 Summer Olympics
-|2020 Summer Olympics    |Season    |InstanceOf    |Summer Olympics
+|2020 Men's 800m    |Competition    |HasParentComp    |2020 Summer Olympics
+|2020 Summer Olympics    |Competition    |InstanceOf    |Summer Olympics
 |Summer Olympics    |Recurring    |HasGoverningBody    |IOC
 |=======================
 .Giro d'Italia
 [options="header,footer"]
 |=======================
 |Competition      |Type      |Relationship      |Parent
-|Giro d'Italia 2019    |Season    |InstanceOf    |Giro d'Italia
-|Giro d'Italia 2019    |Season    |HasParentComp    |UCI World Tour 2019
+|Giro d'Italia 2019    |Competition    |InstanceOf    |Giro d'Italia
+|Giro d'Italia 2019    |Competition    |HasParentComp    |UCI World Tour 2019
 |Giro d'Italia    |Recurring    |HasParentComp    |UCI World Tour
-|UCI World Tour 2019    |Season    |InstanceOf    |UCI World Tour
+|UCI World Tour 2019    |Competition    |InstanceOf    |UCI World Tour
 |UCI World Tour    |Recurring    |HasGoverningBody    |Union Cycliste Internationale
 |=======================
 
@@ -93,7 +93,7 @@ See: https://iptc.org/std/other/bbc-ontologies/sport.html[BBC Sport Ontology]
 |Frascati - Terracina - 140km    |ParticipationSplit    |HasEvent    |Giro d'Italia 2019
 |Giro d'Italia 2019    |Event    |HasComp    |UCI World Tour 2019
 |Giro d'Italia    |*RecurringEvent(?)*    |HasParentComp    |UCI World Tour (*** Do we need recurring type property for Event? Does BBC have that? ***)
-|UCI World Tour 2019    |Season    |InstanceOf    |UCI World Tour
+|UCI World Tour 2019    |Competition    |InstanceOf    |UCI World Tour
 |UCI World Tour    |Recurring    |HasGoverningBody    |Union Cycliste Internationale
 |=======================
 

@@ -19,8 +19,7 @@ The main concepts in the model and their definitions.
 |SportsSchema      |SportsML      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example
 |GoverningBody      |   |Organization    |SportsGoverningBody        | GoverningBody        |IOC      |UEFA(?)
 |Competition      |   |    |CompetitionSeries        |RecurringCompetition      |Summer Olympics      |EPL
-|Competition      |tournament    |Competition    |Competition        |N/A
-DivisionalCompetition, MedalCompetition, MultiDisciplineCompetition, MultiRoundCompetition, MultiStageCompetition      |Tokyo 2020      |EPL 2021-22
+|Competition      |tournament    |Competition    |Competition        |DivisionalCompetition, MedalCompetition, MultiDisciplineCompetition, MultiRoundCompetition, MultiStageCompetition      |Tokyo 2020      |EPL 2021-22
 |Competition      |tournament    |Event    |Competition        |MultiStageCompetition       |Men's 800M      |
 |CompetitionPhase      |tournament-part    |Phase    |Round        |Round      |Men's 800M Semi-Final      |Week 1
 |Event      |sports-event  |Event Unit       |UnitCompetition        |UnitCompetition      |Men's 800M Semi-Final Heat 1     |ManU vs Chelsea Dec. 4
@@ -29,14 +28,14 @@ DivisionalCompetition, MedalCompetition, MultiDisciplineCompetition, MultiRoundC
 .Competition Structure Olympic Men's Track Cycling (Sprint)
 [options="header,footer"]
 |=======================
-|IPTC      |IOC      |OpenAthletics      |BBC      |Event/Phase/Comp
-|GoverningBody    |Organization    |SportsGoverningBody        | GoverningBody        |IOC
-|Competition    |    |CompetitionSeries        |RecurringCompetition      |Summer Olympics
-|Competition    |Competition    |Competition        |DivisionalCompetition      |Tokyo 2020
-|Competition  |Event       |Competition        |MultiStageCompetition      |Men's Sprint
-|CompetitionPhase  |Phase       |Round        |KnockoutCompetition      |Men's Sprint Semi-Finals
-|CompetitionPhase  |Event Unit       |UnitCompetition (?)       |Round      |Men's Sprint Semi-Finals Heat 1
-|Event  |Event Unit       |UnitCompetition        |UnitCompetition      |Men's Sprint Semi-Finals Heat 1, Race 1
+|IPTC      |SportsML      |IOC      |OpenAthletics      |BBC      |Event/Phase/Comp
+|GoverningBody    |     |Organization    |SportsGoverningBody        | GoverningBody        |IOC
+|Competition    |     |    |CompetitionSeries        |RecurringCompetition      |Summer Olympics
+|Competition    |tournament      |Competition    |Competition        |DivisionalCompetition      |Tokyo 2020
+|Competition  |tournament      |Event       |Competition        |MultiStageCompetition      |Men's Sprint
+|CompetitionPhase  |tournament-part      |Phase       |Round        |KnockoutCompetition      |Men's Sprint Semi-Finals
+|CompetitionPhase  |tournament-part      |Event Unit       |UnitCompetition (?)       |Round      |Men's Sprint Semi-Finals Heat 1
+|Event  |sports-event      |Event Unit       |UnitCompetition        |UnitCompetition      |Men's Sprint Semi-Finals Heat 1, Race 1
 |=======================
 
 
@@ -44,10 +43,10 @@ DivisionalCompetition, MedalCompetition, MultiDisciplineCompetition, MultiRoundC
 .Competitors and Membership
 [options="header,footer"]
 |=======================
-|IPTC      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example      |Note
-|GoverningBody    |Organization    |GoverningBody, Federation, Organization        |GoverningBody         |Canadian Olympic Committee, Badminton World Federation     |UEFA      |IOC Organization is NOC and/or International Federation
-|Team    |Team    |Team    |CompetitiveSportingOrganisation          |Peru Men's Hockey      |Chelsea      |BBC includes NOC
-|Athlete    |Athlete    |Athlete    |Person          |Eileen Gu      |Mohamed Salah      |
+|IPTC      |SportsML      |IOC      |OpenAthletics      |BBC      |Oly Example      |EPL Example      |Note
+|GoverningBody    |      |Organization    |GoverningBody, Federation, Organization        |GoverningBody         |Canadian Olympic Committee, Badminton World Federation     |UEFA      |IOC Organization is NOC and/or International Federation
+|Team    |team      |Team    |Team    |CompetitiveSportingOrganisation          |Peru Men's Hockey      |Chelsea      |BBC includes NOC
+|Athlete    |player      |Athlete    |Athlete    |Person          |Eileen Gu      |Mohamed Salah      |
 |=======================
 
 
